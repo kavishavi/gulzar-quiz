@@ -1,0 +1,1082 @@
+{
+  "days": [
+    {
+      "date": "2026-12-13",
+      "questions": [
+        {
+          "id": "gz-051",
+          "category": "जीवन",
+          "question": "हैदराबाद की जुगलबंदी में शुरुआत किसकी ग़ज़लों से हुई?",
+          "option_1": "जगजीत सिंह",
+          "option_2": "ग़ुलाम अली",
+          "option_3": "हरिहरन",
+          "option_4": "भूपिंदर सिंह",
+          "correct_answer": "1",
+          "note": "प्रत्यक्षदर्शी की रिपोर्ट के अनुसार जगजीत सिंह ने पहले अपनी ग़ज़लें पेश कीं।",
+          "source": "https://gulzaronline.com/2009/10/12/jugalbandi-gulzar-jagjit-singh-in-html/"
+        },
+        {
+          "id": "gz-084",
+          "category": "किताबें",
+          "question": "गुलज़ार की जनवरी 2009 की जयपुर यात्रा के वृत्तांत में किस किताब के विमोचन की सूचना है?",
+          "option_1": "यार जुलाहे",
+          "option_2": "कुछ तो कहिए",
+          "option_3": "निंदिया चोर",
+          "option_4": "सस्पेक्टेड पोएम्स",
+          "correct_answer": "1",
+          "note": "पोस्ट में यार जुलाहे के विमोचन की सूचना दी गई है।",
+          "source": "https://gulzaronline.com/2009/01/20/blog-post_21-html/"
+        },
+        {
+          "id": "gz-078",
+          "category": "कविता",
+          "question": "«रीढ़» में विद्यार्थी शिक्षक से आख़िर में क्या चाहता है?",
+          "option_1": "कपड़े",
+          "option_2": "हौसला",
+          "option_3": "पैसे",
+          "option_4": "अनाज",
+          "correct_answer": "2",
+          "note": "वह पैसे लेने से मना करता है और चाहता है कि शिक्षक उसकी पीठ पर हाथ रखकर उसे लड़ने को कहें।",
+          "source": "https://gulzaronline.com/2009/08/27/reedh-one-of-most-inspiring-poems-html/"
+        },
+        {
+          "id": "gz-015",
+          "category": "सिनेमा",
+          "question": "«ख़ुशबू» के साहित्यिक आधार «पंडित मोशाय» के लेखक कौन हैं?",
+          "option_1": "शरतचंद्र चट्टोपाध्याय",
+          "option_2": "विभूतिभूषण बंद्योपाध्याय",
+          "option_3": "रवींद्रनाथ ठाकुर",
+          "option_4": "बंकिमचंद्र चट्टोपाध्याय",
+          "correct_answer": "1",
+          "note": "फ़िल्म शरतचंद्र की रचना पंडित मोशाय पर आधारित है।",
+          "source": "https://gulzaronline.com/2010/08/20/online-gulzar-quiz-birthday-html/"
+        },
+        {
+          "id": "gz-047",
+          "category": "गीत",
+          "question": "«छैयाँ छैयाँ» में सुखविंदर सिंह के साथ किसकी आवाज़ है?",
+          "option_1": "कविता कृष्णमूर्ति",
+          "option_2": "अनुराधा पौडवाल",
+          "option_3": "अलका याज्ञिक",
+          "option_4": "सपना अवस्थी",
+          "correct_answer": "4",
+          "note": "गीत में सुखविंदर सिंह और सपना अवस्थी ने गाया।",
+          "source": "https://gulzaronline.com/2011/04/17/song-that-rocked-nation-chhaiyyan-html/"
+        },
+        {
+          "id": "gz-031",
+          "category": "जीवन",
+          "question": "2017 के जश्न-ए-रेख़्ता में गुलज़ार से किसने बातचीत की?",
+          "option_1": "पवन के. वर्मा",
+          "option_2": "शेखर गुप्ता",
+          "option_3": "संजॉय रॉय",
+          "option_4": "जावेद सिद्दीकी",
+          "correct_answer": "4",
+          "note": "गुलज़ार ऑनलाइन पर दर्ज इस सत्र के साथी जावेद सिद्दीकी हैं।",
+          "source": "https://gulzaronline.com/2017/04/02/gulzar-at-jashn-e-rekhta-2017-session-video/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "questions": [
+        {
+          "id": "gz-035",
+          "category": "सिनेमा",
+          "question": "गुलज़ार की फ़िल्म «मीरा» का संगीत अंततः किसने दिया?",
+          "option_1": "राहुल देव बर्मन",
+          "option_2": "सलील चौधरी",
+          "option_3": "रवि शंकर",
+          "option_4": "लक्ष्मीकांत-प्यारेलाल",
+          "correct_answer": "3",
+          "note": "पहले लक्ष्मीकांत-प्यारेलाल जुड़े थे; अंततः रवि शंकर ने संगीत दिया।",
+          "source": "https://gulzaronline.com/2010/08/20/online-gulzar-quiz-birthday-html/"
+        },
+        {
+          "id": "gz-029",
+          "category": "किताबें",
+          "question": "«अनदर 100 लिरिक्स» में गीतों का संकलन और अनुवाद किसने किया?",
+          "option_1": "पवन के. वर्मा",
+          "option_2": "संजॉय शेखर",
+          "option_3": "नसरीन मुन्नी कबीर",
+          "option_4": "रख़्शंदा जलील",
+          "correct_answer": "2",
+          "note": "पुस्तक का संकलन और अनुवाद संजॉय शेखर ने किया।",
+          "source": "https://gulzaronline.com/2016/03/19/another-100-lyrics-upcoming-release/"
+        },
+        {
+          "id": "gz-026",
+          "category": "जीवन",
+          "question": "गुलज़ार के घर का नाम क्या है, जहाँ उनकी ऑस्कर ट्रॉफ़ी पहुँची?",
+          "option_1": "जलसा",
+          "option_2": "आशीर्वाद",
+          "option_3": "बोस्किआना",
+          "option_4": "मन्नत",
+          "correct_answer": "3",
+          "note": "ऑस्कर ट्रॉफ़ी उनके घर बोस्किआना पहुँची।",
+          "source": "https://gulzaronline.com/2009/03/25/oscar-arrived-at-boskyana-html/"
+        },
+        {
+          "id": "gz-009",
+          "category": "किताबें",
+          "question": "«ज़ीरो लाइन» में गुलज़ार की रचनाएँ किस ऐतिहासिक घटना पर हैं?",
+          "option_1": "दांडी मार्च",
+          "option_2": "भारत छोड़ो आंदोलन",
+          "option_3": "भारत का विभाजन",
+          "option_4": "चंपारण सत्याग्रह",
+          "correct_answer": "3",
+          "note": "इस किताब में विभाजन पर गुलज़ार की रचनाओं का अंग्रेज़ी अनुवाद है।",
+          "source": "https://gulzaronline.com/2017/08/21/zero-line-books-2017/"
+        },
+        {
+          "id": "gz-008",
+          "category": "कविता",
+          "question": "“तुझे देखा ही नहीं” «माँ» नज़्म में वक्ता अपनी माँ को कहाँ खोजता है?",
+          "option_1": "एक तस्वीर में",
+          "option_2": "अपने चेहरे में",
+          "option_3": "किसी चिट्ठी में",
+          "option_4": "पुराने घर में",
+          "correct_answer": "2",
+          "note": "वक्ता अपने चेहरे के नक़्शों में माँ की झलक ढूँढता है।",
+          "source": "https://gulzaronline.com/2010/08/19/maa-mother-poems-tribute/"
+        },
+        {
+          "id": "gz-017",
+          "category": "गीत",
+          "question": "«जय हिंद हिंद, जय इंडिया» किस प्रतियोगिता के लिए लिखा गया?",
+          "option_1": "हॉकी विश्व कप",
+          "option_2": "कबड्डी विश्व कप",
+          "option_3": "फ़ुटबॉल विश्व कप",
+          "option_4": "क्रिकेट विश्व कप",
+          "correct_answer": "1",
+          "note": "यह गीत 2018 के हॉकी विश्व कप का आधिकारिक गीत था।",
+          "source": "https://gulzaronline.com/2018/11/27/jai-hind-jai-india-hockey-world-cup-2018-anthem-song-with-a-r-rahman-live-performance/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "questions": [
+        {
+          "id": "gz-086",
+          "category": "जीवन",
+          "question": "गुलज़ार ने अपनी बेटी मेघना को किस घरेलू नाम से पुकारा है?",
+          "option_1": "बबली",
+          "option_2": "गुड्डी",
+          "option_3": "बोस्की",
+          "option_4": "चुटकी",
+          "correct_answer": "3",
+          "note": "साक्षात्कार में मेघना के लिए बोस्की का नाम मिलता है।",
+          "source": "https://gulzaronline.com/2006/08/05/interview-i-wont-fulfil-expectations-in-expected-ways-ians-2006/"
+        },
+        {
+          "id": "gz-039",
+          "category": "किताबें",
+          "question": "«ज़ीरो लाइन» का अंग्रेज़ी अनुवाद किसने किया?",
+          "option_1": "नसरीन मुन्नी कबीर",
+          "option_2": "संजॉय शेखर",
+          "option_3": "पवन के. वर्मा",
+          "option_4": "रख़्शंदा जलील",
+          "correct_answer": "4",
+          "note": "इस संग्रह की अंग्रेज़ी अनुवादक रख़्शंदा जलील हैं।",
+          "source": "https://gulzaronline.com/2017/08/21/zero-line-books-2017/"
+        },
+        {
+          "id": "gz-033",
+          "category": "कविता",
+          "question": "«दो मासूम खुदा» में मंदिर की तुलना किससे की गई है?",
+          "option_1": "लॉकिट से",
+          "option_2": "बटवे से",
+          "option_3": "झरने से",
+          "option_4": "बस्ते से",
+          "correct_answer": "2",
+          "note": "बस्ती बस्ते जितनी है, मस्जिद लॉकिट जितनी और मंदिर बटवे जितना।",
+          "source": "https://gulzaronline.com/2010/09/28/do-masoom-khuda-html/"
+        },
+        {
+          "id": "gz-066",
+          "category": "जीवन",
+          "question": "राज्यसभा टीवी के «गुफ़्तगू» में गुलज़ार से किसने बात की?",
+          "option_1": "अंबरीश मिश्र",
+          "option_2": "शेखर गुप्ता",
+          "option_3": "जावेद सिद्दीकी",
+          "option_4": "इरफ़ान",
+          "correct_answer": "4",
+          "note": "गुफ़्तगू की इस कड़ी के मेज़बान इरफ़ान हैं।",
+          "source": "https://gulzaronline.com/2015/04/02/guftagoo-with-irfan-interview-on-rs-tv/"
+        },
+        {
+          "id": "gz-045",
+          "category": "सिनेमा",
+          "question": "गुलज़ार की «मीरा» में गीतों के शब्द मुख्यतः किसकी रचनाओं से हैं?",
+          "option_1": "कबीरदास",
+          "option_2": "तुलसीदास",
+          "option_3": "सूरदास",
+          "option_4": "मीराबाई",
+          "correct_answer": "4",
+          "note": "फ़िल्म के गीत मीराबाई के भजन हैं, गुलज़ार के लिखे फ़िल्मी गीत नहीं।",
+          "source": "https://gulzaronline.com/2010/08/20/online-gulzar-quiz-birthday-html/"
+        },
+        {
+          "id": "gz-089",
+          "category": "गीत",
+          "question": "«राज़ी» के ऐ वतन के महिला संस्करण की मुख्य गायिका कौन हैं?",
+          "option_1": "श्रेया घोषाल",
+          "option_2": "सुनिधि चौहान",
+          "option_3": "हर्षदीप कौर",
+          "option_4": "मोनाली ठाकुर",
+          "correct_answer": "2",
+          "note": "इस संस्करण के गीत-क्रेडिट में सुनिधि चौहान और सत्यजीत जेना के नाम हैं।",
+          "source": "https://gulzaronline.com/2018/04/18/raazi-audio-2018/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "questions": [
+        {
+          "id": "gz-025",
+          "category": "सिनेमा",
+          "question": "«आंधी» में जे.के. का किरदार किसने निभाया?",
+          "option_1": "विनोद खन्ना",
+          "option_2": "राजेश खन्ना",
+          "option_3": "अमोल पालेकर",
+          "option_4": "संजीव कुमार",
+          "correct_answer": "4",
+          "note": "गुलज़ार ऑनलाइन की फ़िल्म संबंधी पोस्ट में संजीव कुमार का नाम है।",
+          "source": "https://gulzaronline.com/2010/08/20/online-gulzar-quiz-birthday-html/"
+        },
+        {
+          "id": "gz-048",
+          "category": "कविता",
+          "question": "«एक मंज़र गर्मी का» में लैम्प के नीचे लड़के को देखकर वक्ता को पहले किस लेखक की याद आती है?",
+          "option_1": "गोर्की",
+          "option_2": "प्रेमचंद",
+          "option_3": "थॉमस हार्डी",
+          "option_4": "डिकेन्स",
+          "correct_answer": "1",
+          "note": "कविता पहले गोर्की का नाम लेती है, फिर दूसरे लेखकों की ओर जाती है।",
+          "source": "https://gulzaronline.com/2010/05/22/blog-post-html-3/"
+        },
+        {
+          "id": "gz-063",
+          "category": "कविता",
+          "question": "“मैं कैनवास आसमां का खोलता हूं” होली की त्रिवेणी में कैनवास किसका है?",
+          "option_1": "ज़मीन का",
+          "option_2": "दीवार का",
+          "option_3": "समंदर का",
+          "option_4": "आसमान का",
+          "correct_answer": "4",
+          "note": "कविता में आसमान को रंग भरने का कैनवास बनाया गया है।",
+          "source": "https://gulzaronline.com/2009/03/10/holi-mubaarak-html/"
+        },
+        {
+          "id": "gz-062",
+          "category": "गीत",
+          "question": "«इश्क़ दी बाजियाँ» की धुन किसने बनाई?",
+          "option_1": "अजय-अतुल",
+          "option_2": "शंकर-एहसान-लॉय",
+          "option_3": "सचिन-जिगर",
+          "option_4": "लक्ष्मीकांत-प्यारेलाल",
+          "correct_answer": "2",
+          "note": "इस गीत के संगीतकार शंकर-एहसान-लॉय हैं।",
+          "source": "https://gulzaronline.com/2018/06/19/soorma-ishq-di-baajiyaan-new-song/"
+        },
+        {
+          "id": "gz-014",
+          "category": "किताबें",
+          "question": "«कुछ तो कहिए» किस प्रकाशन से आया?",
+          "option_1": "भारतीय ज्ञानपीठ",
+          "option_2": "राजकमल प्रकाशन",
+          "option_3": "वाणी प्रकाशन",
+          "option_4": "राधाकृष्ण प्रकाशन",
+          "correct_answer": "3",
+          "note": "गुलज़ार ऑनलाइन इसे वाणी प्रकाशन का काव्य-संग्रह बताता है।",
+          "source": "https://gulzaronline.com/2017/04/30/kuchh-to-kahiye-book-2017/"
+        },
+        {
+          "id": "gz-046",
+          "category": "जीवन",
+          "question": "मराठी कविता से जुड़ने में किस साहित्यकार की काव्य-पाठ बैठकों ने गुलज़ार की मदद की?",
+          "option_1": "दिलीप चित्रे",
+          "option_2": "विंदा करंदीकर",
+          "option_3": "पी. एल. देशपांडे",
+          "option_4": "बाल सीताराम मर्ढेकर",
+          "correct_answer": "3",
+          "note": "गुलज़ार ने पी. एल. देशपांडे के काव्य-पाठ की शामों को शुरुआती प्रभाव बताया है।",
+          "source": "https://gulzaronline.com/2017/01/18/interview-a-mediator-between-cultures-the-hindu-2017/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "questions": [
+        {
+          "id": "gz-082",
+          "category": "गीत",
+          "question": "«सैम बहादुर» के गीतों का संगीत किस तिकड़ी ने दिया?",
+          "option_1": "कल्याणजी-आनंदजी",
+          "option_2": "आनंद-मिलिंद",
+          "option_3": "शंकर-एहसान-लॉय",
+          "option_4": "लक्ष्मीकांत-प्यारेलाल",
+          "correct_answer": "3",
+          "note": "फ़िल्म के संगीत के लिए शंकर, एहसान और लॉय को श्रेय दिया गया है।",
+          "source": "https://gulzaronline.com/2023/11/26/sam-bahadur-2023-all-songs-juke-box/"
+        },
+        {
+          "id": "gz-076",
+          "category": "जीवन",
+          "question": "2009 के जयपुर काव्य सत्र में गुलज़ार की नज़्में और त्रिवेणियाँ उनके साथ किसने पेश कीं?",
+          "option_1": "पवन वर्मा",
+          "option_2": "शेखर गुप्ता",
+          "option_3": "के. सच्चिदानंदन",
+          "option_4": "संजॉय शेखर",
+          "correct_answer": "1",
+          "note": "गुलज़ार और पवन के. वर्मा ने हिंदुस्तानी और अंग्रेज़ी में रचनाएँ पढ़ीं।",
+          "source": "https://gulzaronline.com/2009/01/21/ii-html/"
+        },
+        {
+          "id": "gz-034",
+          "category": "किताबें",
+          "question": "«दो लोग» का अंग्रेज़ी अनुवाद किसने किया?",
+          "option_1": "संजॉय शेखर ने",
+          "option_2": "गुलज़ार ने",
+          "option_3": "रख़्शंदा जलील ने",
+          "option_4": "पवन वर्मा ने",
+          "correct_answer": "2",
+          "note": "गुलज़ार ने अपना उपन्यास स्वयं अंग्रेज़ी में अनूदित किया।",
+          "source": "https://gulzaronline.com/2017/11/05/do-log-two-books-2017/"
+        },
+        {
+          "id": "gz-075",
+          "category": "सिनेमा",
+          "question": "गुलज़ार का गीत रखने वाली «पिंजरे के पंछी» का निर्देशन किस संगीतकार ने किया?",
+          "option_1": "राहुल देव बर्मन",
+          "option_2": "सलील चौधरी",
+          "option_3": "सचिन देव बर्मन",
+          "option_4": "हेमंत कुमार",
+          "correct_answer": "2",
+          "note": "गुलज़ार ऑनलाइन के फ़िल्मी संदर्भ में सलील चौधरी निर्देशक बताए गए हैं।",
+          "source": "https://gulzaronline.com/2010/08/20/online-gulzar-quiz-birthday-html/"
+        },
+        {
+          "id": "gz-073",
+          "category": "कविता",
+          "question": "होली वाली दूसरी रचना में चाँद किसके ऊपर चढ़ता हुआ दिखाई देता है?",
+          "option_1": "मंदिर के शिखर के",
+          "option_2": "किले की बुर्ज के",
+          "option_3": "टीवी टॉवर के",
+          "option_4": "घंटाघर की छत के",
+          "correct_answer": "3",
+          "note": "कविता में होटल के पीछे के टीवी टॉवर पर चाँद दिखता है।",
+          "source": "https://gulzaronline.com/2009/03/10/holi-mubaarak-html/"
+        },
+        {
+          "id": "gz-087",
+          "category": "गीत",
+          "question": "«राज़ी» के ऐ वतन के पुरुष संस्करण में मुख्य गायक कौन हैं?",
+          "option_1": "सिद्धार्थ महादेवन",
+          "option_2": "सुखविंदर सिंह",
+          "option_3": "अरिजीत सिंह",
+          "option_4": "शंकर महादेवन",
+          "correct_answer": "3",
+          "note": "पुरुष संस्करण अरिजीत सिंह और कोरस ने गाया।",
+          "source": "https://gulzaronline.com/2018/04/18/raazi-audio-2018/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "questions": [
+        {
+          "id": "gz-038",
+          "category": "कविता",
+          "question": "«माँ» नज़्म में लोग वक्ता के किस अंग को उसकी माँ जैसा बताते हैं?",
+          "option_1": "आँखें",
+          "option_2": "दाँत",
+          "option_3": "पाँव",
+          "option_4": "कान",
+          "correct_answer": "1",
+          "note": "लोग उसकी आँखें माँ जैसी बताते हैं।",
+          "source": "https://gulzaronline.com/2010/08/19/maa-mother-poems-tribute/"
+        },
+        {
+          "id": "gz-072",
+          "category": "गीत",
+          "question": "«राज़ी» के ऐ वतन के महिला संस्करण में गीत-लेखन का श्रेय गुलज़ार के साथ किसे है?",
+          "option_1": "फ़ैज़ अहमद फ़ैज़",
+          "option_2": "साहिर लुधियानवी",
+          "option_3": "अल्लामा इक़बाल",
+          "option_4": "कैफ़ी आज़मी",
+          "correct_answer": "3",
+          "note": "गीत-क्रेडिट में गुलज़ार और अल्लामा इक़बाल दोनों के नाम हैं।",
+          "source": "https://gulzaronline.com/2018/04/18/raazi-audio-2018/"
+        },
+        {
+          "id": "gz-055",
+          "category": "सिनेमा",
+          "question": "जिस हिंदी रूपांतर «छत्रन» से गुलज़ार जुड़े, उसमें मूल कहानी किन दो पशु-पात्रों की है?",
+          "option_1": "टॉम और जेरी",
+          "option_2": "टिमन और पुंबा",
+          "option_3": "मोगली और बघीरा",
+          "option_4": "माइलो और ओटिस",
+          "correct_answer": "4",
+          "note": "छत्रन, द एडवेंचर्स ऑफ़ माइलो ऐंड ओटिस का हिंदी रूप है।",
+          "source": "https://gulzaronline.com/2010/08/20/online-gulzar-quiz-birthday-html/"
+        },
+        {
+          "id": "gz-079",
+          "category": "किताबें",
+          "question": "टैगोर के अनुवादों का त्रिभाषी सेट किन भाषाओं में है?",
+          "option_1": "हिंदी, पंजाबी, अंग्रेज़ी",
+          "option_2": "हिंदी, बांग्ला, अंग्रेज़ी",
+          "option_3": "हिंदी, उर्दू, बांग्ला",
+          "option_4": "मराठी, बांग्ला, अंग्रेज़ी",
+          "correct_answer": "2",
+          "note": "सेट में बांग्ला मूल, गुलज़ार का हिंदी रूप और अंग्रेज़ी अनुवाद हैं।",
+          "source": "https://gulzaronline.com/2016/03/19/gulzar-translates-tagore-upcoming-release/"
+        },
+        {
+          "id": "gz-040",
+          "category": "सिनेमा",
+          "question": "गुलज़ार की अपनी याद के मुताबिक «आंधी» की पटकथा और «काली आंधी» में कौन-सी पहले लिखी गई?",
+          "option_1": "उन्होंने क्रम नहीं बताया",
+          "option_2": "दोनों साथ पूरी हुईं",
+          "option_3": "फ़िल्म की पटकथा",
+          "option_4": "उपन्यास की पांडुलिपि",
+          "correct_answer": "3",
+          "note": "गुलज़ार के अनुसार फ़िल्म की पटकथा पहले लिखी गई; उपन्यास की योजना उस पर चर्चा के दौरान बनी।",
+          "source": "https://gulzaronline.com/2006/10/01/kaali-aandhi-se-pahle-aandhi/"
+        },
+        {
+          "id": "gz-056",
+          "category": "जीवन",
+          "question": "2019 के जयपुर सत्र «बिकॉज़ वी आर» में गुलज़ार के साथ कौन थीं?",
+          "option_1": "मेघना गुलज़ार",
+          "option_2": "शबाना आज़मी",
+          "option_3": "नसरीन मुन्नी कबीर",
+          "option_4": "दीप्ति नवल",
+          "correct_answer": "1",
+          "note": "गुलज़ार और मेघना ने जयपुर में इस सत्र में साथ बातचीत की।",
+          "source": "https://gulzaronline.com/2019/01/27/because-we-are-gulzar-meghna-in-conversation-jlf-2019/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "questions": [
+        {
+          "id": "gz-083",
+          "category": "कविता",
+          "question": "गुलज़ार ने «कड़वी हवा» देखने के बाद किस विषय पर कविता लिखी?",
+          "option_1": "सांस्कृतिक और भाषाई विविधता",
+          "option_2": "शहरी बेरोज़गारी",
+          "option_3": "जलवायु परिवर्तन",
+          "option_4": "बाल मज़दूरी",
+          "correct_answer": "3",
+          "note": "कविता फ़िल्म के मुख्य विषय, जलवायु परिवर्तन, से प्रेरित थी।",
+          "source": "https://gulzaronline.com/2017/11/02/poem-kadwi-hawa/"
+        },
+        {
+          "id": "gz-085",
+          "category": "सिनेमा",
+          "question": "गुलज़ार की कहानी पर बने «किरदार» के «सनसेट बुलेवार्ड» प्रसंग में मुख्य भूमिका किसने की?",
+          "option_1": "जोहरा सहगल",
+          "option_2": "नादिरा",
+          "option_3": "सुषमा सेठ",
+          "option_4": "दीना पाठक",
+          "correct_answer": "2",
+          "note": "गुलज़ार ऑनलाइन इस कड़ी की मुख्य भूमिका के लिए नादिरा का नाम देता है।",
+          "source": "https://gulzaronline.com/2010/08/20/online-gulzar-quiz-birthday-html/"
+        },
+        {
+          "id": "gz-041",
+          "category": "जीवन",
+          "question": "2016 के मराठी साहित्य सम्मेलन में गुलज़ार के साथ बातचीत किसने की?",
+          "option_1": "अंबरीश मिश्र",
+          "option_2": "पवन के. वर्मा",
+          "option_3": "शेखर गुप्ता",
+          "option_4": "जावेद सिद्दीकी",
+          "correct_answer": "1",
+          "note": "सत्र की रिकॉर्डिंग अंबरीश मिश्र को वार्ताकार बताती है।",
+          "source": "https://gulzaronline.com/2016/01/28/jlf-2016-session-video/"
+        },
+        {
+          "id": "gz-027",
+          "category": "गीत",
+          "question": "«छैयाँ छैयाँ» की नृत्य-रचना किसने की?",
+          "option_1": "गीता कपूर",
+          "option_2": "फ़राह ख़ान",
+          "option_3": "सरोज ख़ान",
+          "option_4": "वैभवी मर्चेंट",
+          "correct_answer": "2",
+          "note": "गाने की नृत्य-रचना का श्रेय फ़राह ख़ान को है।",
+          "source": "https://gulzaronline.com/2011/04/17/song-that-rocked-nation-chhaiyyan-html/"
+        },
+        {
+          "id": "gz-058",
+          "category": "कविता",
+          "question": "«कितनी गिरहें» की प्रस्तुति «चाँद परोसा है» में किसकी आवाज़ है?",
+          "option_1": "सीमा सहगल",
+          "option_2": "रेखा भारद्वाज",
+          "option_3": "मिताली",
+          "option_4": "शुभा मुद्गल",
+          "correct_answer": "3",
+          "note": "गुलज़ार ऑनलाइन के अनुसार एल्बम में यह रचना मिताली की आवाज़ में है।",
+          "source": "https://gulzaronline.com/2009/03/08/gulzar-saabs-poem-on-womens-day-html/"
+        },
+        {
+          "id": "gz-049",
+          "category": "किताबें",
+          "question": "«सस्पेक्टेड पोएम्स» का प्रकाशक कौन था?",
+          "option_1": "वाणी प्रकाशन",
+          "option_2": "ऑक्सफ़ोर्ड प्रेस",
+          "option_3": "हार्पर कॉलिन्स",
+          "option_4": "पेंगुइन वाइकिंग",
+          "correct_answer": "4",
+          "note": "किताब की पोस्ट में पेंगुइन वाइकिंग का नाम है।",
+          "source": "https://gulzaronline.com/2017/01/20/books-suspected-poems-2017/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "questions": [
+        {
+          "id": "gz-012",
+          "category": "गीत",
+          "question": "«जंगल जंगल बात चली है» का पुराना संस्करण किस प्रसारक की «जंगल बुक» शृंखला से जुड़ा है?",
+          "option_1": "दूरदर्शन",
+          "option_2": "स्टार प्लस",
+          "option_3": "ज़ी टीवी",
+          "option_4": "आकाशवाणी",
+          "correct_answer": "1",
+          "note": "गुलज़ार और विशाल ने पहले इस गीत पर दूरदर्शन की शृंखला के लिए काम किया था।",
+          "source": "https://gulzaronline.com/2016/03/26/jungle-jungle-baat-chali-hai-mowgli-is-back/"
+        },
+        {
+          "id": "gz-060",
+          "category": "सिनेमा",
+          "question": "«ख़ुशबू» में जीतेंद्र के साथ कौन-सी अभिनेत्री हैं?",
+          "option_1": "मौसमी चटर्जी",
+          "option_2": "हेमा मालिनी",
+          "option_3": "शर्मिला टैगोर",
+          "option_4": "जया भादुड़ी",
+          "correct_answer": "3",
+          "note": "गुलज़ार ऑनलाइन का फ़िल्म प्रसंग जीतेंद्र और शर्मिला टैगोर के दृश्य का है।",
+          "source": "https://gulzaronline.com/2010/08/20/online-gulzar-quiz-birthday-html/"
+        },
+        {
+          "id": "gz-074",
+          "category": "किताबें",
+          "question": "«जिया जले» वाली बातचीत की किताब में मुख्यतः किसकी रचना-प्रक्रिया पर चर्चा है?",
+          "option_1": "फ़िल्मी गीतों की",
+          "option_2": "बाल उपन्यासों की",
+          "option_3": "रेडियो नाटकों की",
+          "option_4": "यात्रा-वृत्तांतों की",
+          "correct_answer": "1",
+          "note": "गुलज़ार अपने कई फ़िल्मी गीतों के बनने की कहानियाँ बताते हैं।",
+          "source": "https://gulzaronline.com/2018/11/18/jiya-jale-the-stories-of-songs-gulzar-in-conversation-with-nasreen-munni-kabir/"
+        },
+        {
+          "id": "gz-013",
+          "category": "कविता",
+          "question": "“ट्रैफ़िक के सिग्नल पे नज़र है!” «एक और मंज़र: ट्रैफ़िक सिग्नल का» में कार के शीशे पर कौन थपथपाता है?",
+          "option_1": "एक दुकानदार",
+          "option_2": "एक राहगीर",
+          "option_3": "एक भिखारी",
+          "option_4": "एक सिपाही",
+          "correct_answer": "3",
+          "note": "कविता में एक भिखारी कारों के शीशों पर थपथपाता है।",
+          "source": "https://gulzaronline.com/2010/05/22/blog-post_23-html/"
+        },
+        {
+          "id": "gz-032",
+          "category": "गीत",
+          "question": "«इश्क़ दी बाजियाँ» के मुख्य गायक कौन हैं?",
+          "option_1": "सुखविंदर सिंह",
+          "option_2": "अरिजीत सिंह",
+          "option_3": "दिलजीत दोसांझ",
+          "option_4": "जावेद अली",
+          "correct_answer": "3",
+          "note": "इस गीत में दिलजीत दोसांझ और कोरस की आवाज़ है।",
+          "source": "https://gulzaronline.com/2018/06/19/soorma-ishq-di-baajiyaan-new-song/"
+        },
+        {
+          "id": "gz-021",
+          "category": "जीवन",
+          "question": "टैगोर को मूल भाषा में पढ़ने के लिए गुलज़ार ने कौन-सी भाषा सीखी?",
+          "option_1": "ओड़िया",
+          "option_2": "मराठी",
+          "option_3": "असमिया",
+          "option_4": "बांग्ला",
+          "correct_answer": "4",
+          "note": "साक्षात्कार में गुलज़ार ने बताया कि उन्होंने बांग्ला सीखी और टैगोर को मूल में पढ़ा।",
+          "source": "https://gulzaronline.com/2017/01/18/interview-a-mediator-between-cultures-the-hindu-2017/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "questions": [
+        {
+          "id": "gz-018",
+          "category": "कविता",
+          "question": "«एक मंज़र गर्मी का» में लड़का किस रोशनी में लिखता दिखाई देता है?",
+          "option_1": "घर की लालटेन की",
+          "option_2": "सड़क के लैम्प की",
+          "option_3": "रेल के डिब्बे की",
+          "option_4": "स्कूल के कमरे की",
+          "correct_answer": "2",
+          "note": "कविता की शुरुआत सड़क के लैम्प के नीचे लिखते लड़के से होती है।",
+          "source": "https://gulzaronline.com/2010/05/22/blog-post-html-3/"
+        },
+        {
+          "id": "gz-065",
+          "category": "सिनेमा",
+          "question": "गुलज़ार के निर्देशन वाली «लेकिन…» में सुचित्रा सेन की किस बेटी ने अभिनय किया?",
+          "option_1": "कोंकणा सेन शर्मा",
+          "option_2": "मून मून सेन",
+          "option_3": "अपर्णा सेन",
+          "option_4": "शर्मिला टैगोर",
+          "correct_answer": "2",
+          "note": "सुचित्रा ने आंधी में, और उनकी बेटी मून मून ने लेकिन… में काम किया।",
+          "source": "https://gulzaronline.com/2010/08/20/online-gulzar-quiz-birthday-html/"
+        },
+        {
+          "id": "gz-030",
+          "category": "सिनेमा",
+          "question": "गुलज़ार की याद के मुताबिक, किस फ़िल्म की शूटिंग में वे और विनोद खन्ना एक-दूसरे को ‘एम.डी.’ कहने लगे?",
+          "option_1": "लेकिन…",
+          "option_2": "मीरा",
+          "option_3": "अचानक",
+          "option_4": "परिचय",
+          "correct_answer": "3",
+          "note": "गुलज़ार इस संबोधन की शुरुआत अचानक की शूटिंग से जोड़ते हैं।",
+          "source": "https://gulzaronline.com/2017/04/28/memoirs-vinod-khanna-was-a-restless-sort-of-a-spirit-2017/"
+        },
+        {
+          "id": "gz-007",
+          "category": "गीत",
+          "question": "«इश्क़ दी बाजियाँ» किस फ़िल्म का गीत है?",
+          "option_1": "सूरमा",
+          "option_2": "मैरी कॉम",
+          "option_3": "साइना",
+          "option_4": "भाग मिल्खा भाग",
+          "correct_answer": "1",
+          "note": "यह गीत 2018 की फ़िल्म सूरमा में है।",
+          "source": "https://gulzaronline.com/2018/06/19/soorma-ishq-di-baajiyaan-new-song/"
+        },
+        {
+          "id": "gz-059",
+          "category": "किताबें",
+          "question": "«दो लोग» में शुरुआती ट्रक-यात्रा किस साल की सर्दियों में शुरू होती है?",
+          "option_1": "1948",
+          "option_2": "1947",
+          "option_3": "1950",
+          "option_4": "1946",
+          "correct_answer": "4",
+          "note": "उपन्यास के परिचय में आरंभ 1946 की सर्दियों में बताया गया है।",
+          "source": "https://gulzaronline.com/2017/11/05/do-log-two-books-2017/"
+        },
+        {
+          "id": "gz-016",
+          "category": "जीवन",
+          "question": "गुलज़ार और जगजीत सिंह की 2009 की हैदराबाद जुगलबंदी किस महल में हुई?",
+          "option_1": "फलकनुमा पैलेस",
+          "option_2": "चौमोहल्ला पैलेस",
+          "option_3": "किंग कोठी पैलेस",
+          "option_4": "पुरानी हवेली",
+          "correct_answer": "2",
+          "note": "रिपोर्ट में चौमोहल्ला पैलेस का नाम है।",
+          "source": "https://gulzaronline.com/2009/10/12/jugalbandi-gulzar-jagjit-singh-in-html/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "questions": [
+        {
+          "id": "gz-071",
+          "category": "जीवन",
+          "question": "विनोद खन्ना से जुड़ी याद में गुलज़ार ने ‘एम.डी.’ का क्या मतलब बताया?",
+          "option_1": "म्यूज़िक डायरेक्टर",
+          "option_2": "माय डियर",
+          "option_3": "मैनेजिंग डायरेक्टर",
+          "option_4": "मिस्टर डायरेक्टर",
+          "correct_answer": "2",
+          "note": "यह दोनों के बीच अपनापन जताने का संबोधन था: माय डियर।",
+          "source": "https://gulzaronline.com/2017/04/28/memoirs-vinod-khanna-was-a-restless-sort-of-a-spirit-2017/"
+        },
+        {
+          "id": "gz-044",
+          "category": "किताबें",
+          "question": "«कुछ तो कहिए» में ग़ज़लों के साथ किस विधा की नई रचनाएँ शामिल हैं?",
+          "option_1": "रुबाई",
+          "option_2": "त्रिवेणी",
+          "option_3": "दोहा",
+          "option_4": "मुक्तक",
+          "correct_answer": "2",
+          "note": "भूमिका में गुलज़ार ने बताया कि उन्होंने इस संग्रह में अपनी नई त्रिवेणियाँ भी रखीं।",
+          "source": "https://gulzaronline.com/2017/04/30/kuchh-to-kahiye-book-2017/"
+        },
+        {
+          "id": "gz-088",
+          "category": "सिनेमा",
+          "question": "जिस फ़िल्म «कड़वी हवा» के लिए गुलज़ार ने कविता लिखी, उसके निर्देशक कौन हैं?",
+          "option_1": "नागेश कुकुनूर",
+          "option_2": "सुधीर रामचंद्र मिश्रा",
+          "option_3": "प्रकाश झा",
+          "option_4": "नील माधव पंडा",
+          "correct_answer": "4",
+          "note": "कविता की पोस्ट में फ़िल्म के निर्देशक नील माधव पंडा बताए गए हैं।",
+          "source": "https://gulzaronline.com/2017/11/02/poem-kadwi-hawa/"
+        },
+        {
+          "id": "gz-024",
+          "category": "किताबें",
+          "question": "टैगोर की «द गार्डनर» का गुलज़ार का हिंदी रूप किस नाम से छपा?",
+          "option_1": "कुछ तो कहिए",
+          "option_2": "निंदिया चोर",
+          "option_3": "बाग़बान",
+          "option_4": "चाँद परोसा है",
+          "correct_answer": "3",
+          "note": "बाग़बान, द गार्डनर का हिंदी अनुवाद है।",
+          "source": "https://gulzaronline.com/2016/03/19/gulzar-translates-tagore-upcoming-release/"
+        },
+        {
+          "id": "gz-023",
+          "category": "कविता",
+          "question": "गुलज़ार की «रीढ़» जिस मूल कविता का अनुवाद है, उसका मराठी शीर्षक क्या है?",
+          "option_1": "किनारा",
+          "option_2": "पाऊस",
+          "option_3": "वाटा",
+          "option_4": "कणा",
+          "correct_answer": "4",
+          "note": "कुसुमाग्रज की कविता कणा का हिंदी रूप रीढ़ है।",
+          "source": "https://gulzaronline.com/2009/08/27/reedh-one-of-most-inspiring-poems-html/"
+        },
+        {
+          "id": "gz-067",
+          "category": "गीत",
+          "question": "«छैयाँ छैयाँ» में शाहरुख़ ख़ान के साथ किस पर गीत फ़िल्माया गया?",
+          "option_1": "मलाइका अरोड़ा",
+          "option_2": "प्रीति ज़िंटा",
+          "option_3": "मनीषा कोइराला",
+          "option_4": "करिश्मा कपूर",
+          "correct_answer": "1",
+          "note": "गीत-विशेष लेख में शाहरुख़ और मलाइका दोनों का नाम है।",
+          "source": "https://gulzaronline.com/2011/04/17/song-that-rocked-nation-chhaiyyan-html/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "questions": [
+        {
+          "id": "gz-042",
+          "category": "गीत",
+          "question": "«जय हिंद हिंद, जय इंडिया» का संगीत किसने दिया?",
+          "option_1": "शंकर-एहसान-लॉय",
+          "option_2": "ए.आर. रहमान",
+          "option_3": "सचिन-जिगर",
+          "option_4": "विशाल भारद्वाज",
+          "correct_answer": "2",
+          "note": "हॉकी विश्व कप के गीत का संगीत ए. आर. रहमान का है।",
+          "source": "https://gulzaronline.com/2018/11/27/jai-hind-jai-india-hockey-world-cup-2018-anthem-song-with-a-r-rahman-live-performance/"
+        },
+        {
+          "id": "gz-019",
+          "category": "किताबें",
+          "question": "«सस्पेक्टेड पोएम्स» की कविताओं का अंग्रेज़ी अनुवाद किसने किया?",
+          "option_1": "नसरीन मुन्नी कबीर",
+          "option_2": "संजॉय शेखर",
+          "option_3": "पवन के. वर्मा",
+          "option_4": "रख़्शंदा जलील",
+          "correct_answer": "3",
+          "note": "गुलज़ार की कविताओं का अंग्रेज़ी अनुवाद पवन के. वर्मा ने किया।",
+          "source": "https://gulzaronline.com/2017/01/20/books-suspected-poems-2017/"
+        },
+        {
+          "id": "gz-070",
+          "category": "सिनेमा",
+          "question": "«लिबास» के किस अभिनेता की बाक़ी डबिंग जॉनी लीवर ने की, जैसा गुलज़ार ऑनलाइन में दर्ज है?",
+          "option_1": "नसीरुद्दीन शाह",
+          "option_2": "आलोक नाथ",
+          "option_3": "उत्पल दत्त",
+          "option_4": "ओम पुरी",
+          "correct_answer": "3",
+          "note": "साइट के फ़िल्म प्रसंग में उत्पल दत्त का नाम है।",
+          "source": "https://gulzaronline.com/2010/08/20/online-gulzar-quiz-birthday-html/"
+        },
+        {
+          "id": "gz-043",
+          "category": "कविता",
+          "question": "«एक और मंज़र: ट्रैफ़िक सिग्नल का» में कार का शीशा खोलने से किस वजह से बचा जाता है?",
+          "option_1": "गर्मी की वजह से",
+          "option_2": "बारिश की वजह से",
+          "option_3": "धूल की वजह से",
+          "option_4": "शोर की वजह से",
+          "correct_answer": "1",
+          "note": "कविता का वक्ता गर्मी में कार का शीशा नहीं खोलना चाहता।",
+          "source": "https://gulzaronline.com/2010/05/22/blog-post_23-html/"
+        },
+        {
+          "id": "gz-037",
+          "category": "गीत",
+          "question": "«जब कभी मुड़ के देखता हूँ मैं» के पूरे संस्करण में भूपिंदर सिंह के साथ किसकी आवाज़ है?",
+          "option_1": "लता मंगेशकर",
+          "option_2": "सुरेश वाडकर",
+          "option_3": "वाणी जयराम",
+          "option_4": "आशा भोसले",
+          "correct_answer": "4",
+          "note": "गुलज़ार ऑनलाइन की गीत-विशेष पोस्ट पूर्ण संस्करण में आशा भोसले को दर्ज करती है।",
+          "source": "https://gulzaronline.com/2013/01/12/jab-kabhi-mud-ke-dekhta-hoon-main-hip-html/"
+        },
+        {
+          "id": "gz-036",
+          "category": "जीवन",
+          "question": "एनडीटीवी के «वॉक द टॉक» में गुलज़ार का साक्षात्कार किसने लिया?",
+          "option_1": "शेखर गुप्ता",
+          "option_2": "इरफ़ान",
+          "option_3": "संजॉय रॉय",
+          "option_4": "जावेद सिद्दीकी",
+          "correct_answer": "1",
+          "note": "2013 के एनडीटीवी कार्यक्रम में शेखर गुप्ता ने उनसे बातचीत की।",
+          "source": "https://gulzaronline.com/2013/09/19/walk-the-talk-with-gulzar/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "questions": [
+        {
+          "id": "gz-011",
+          "category": "जीवन",
+          "question": "2019 के जयपुर साहित्य उत्सव के «जिया जले» सत्र में नसरीन मुन्नी कबीर के साथ बातचीत में कौन शामिल थे?",
+          "option_1": "संजॉय रॉय",
+          "option_2": "पवन के. वर्मा",
+          "option_3": "अंबरीश मिश्र",
+          "option_4": "जावेद सिद्दीकी",
+          "correct_answer": "1",
+          "note": "सत्र में गुलज़ार, नसरीन मुन्नी कबीर और संजॉय रॉय शामिल थे।",
+          "source": "https://gulzaronline.com/2019/01/27/jiya-jale-gulzar-in-conversation-with-nasreen-munni-kabeer-jlf-2019-session-video/"
+        },
+        {
+          "id": "gz-077",
+          "category": "गीत",
+          "question": "«जय हिंद हिंद, जय इंडिया» जिस विश्व कप का गीत था, उसका उद्घाटन किस शहर में हुआ?",
+          "option_1": "कोलकाता",
+          "option_2": "नई दिल्ली",
+          "option_3": "विशाखापत्तनम",
+          "option_4": "भुवनेश्वर",
+          "correct_answer": "4",
+          "note": "2018 हॉकी विश्व कप के उद्घाटन के लिए साइट भुवनेश्वर का नाम देती है।",
+          "source": "https://gulzaronline.com/2018/11/27/jai-hind-jai-india-hockey-world-cup-2018-anthem-song-with-a-r-rahman-live-performance/"
+        },
+        {
+          "id": "gz-053",
+          "category": "कविता",
+          "question": "«रीढ़» में बारिश के बाद लौटने वाला व्यक्ति किससे मिलने आता है?",
+          "option_1": "अपने शिक्षक से",
+          "option_2": "अपने भाई से",
+          "option_3": "अपने पड़ोसी से",
+          "option_4": "अपने डॉक्टर से",
+          "correct_answer": "1",
+          "note": "कविता एक पुराने विद्यार्थी और उसके शिक्षक की मुलाक़ात है।",
+          "source": "https://gulzaronline.com/2009/08/27/reedh-one-of-most-inspiring-poems-html/"
+        },
+        {
+          "id": "gz-069",
+          "category": "किताबें",
+          "question": "गीतों की किताब «जिया जले» में गुलज़ार से बात करने वाली लेखिका का उपनाम क्या है?",
+          "option_1": "चोपड़ा",
+          "option_2": "रंगनाथन",
+          "option_3": "जलील",
+          "option_4": "कबीर",
+          "correct_answer": "4",
+          "note": "पुस्तक में फ़िल्मी गीतों के बनने की कहानियाँ नसरीन मुन्नी कबीर के साथ बातचीत में आती हैं।",
+          "source": "https://gulzaronline.com/2018/11/18/jiya-jale-the-stories-of-songs-gulzar-in-conversation-with-nasreen-munni-kabir/"
+        },
+        {
+          "id": "gz-080",
+          "category": "सिनेमा",
+          "question": "साक्षात्कार में गुलज़ार ने गीतकार के रूप में किस फ़िल्म को अपनी पहली फ़िल्म कहा?",
+          "option_1": "काबुलीवाला",
+          "option_2": "मेरे अपने",
+          "option_3": "बंदिनी",
+          "option_4": "ख़ामोशी",
+          "correct_answer": "3",
+          "note": "गुलज़ार ने स्वयं बंदिनी को गीतकार के रूप में अपनी पहली फ़िल्म कहा।",
+          "source": "https://gulzaronline.com/2006/08/05/interview-i-wont-fulfil-expectations-in-expected-ways-ians-2006/"
+        },
+        {
+          "id": "gz-064",
+          "category": "किताबें",
+          "question": "«अनदर 100 लिरिक्स» में गुलज़ार की किस तरह की रचनाएँ संकलित हैं?",
+          "option_1": "लघुकथाएँ",
+          "option_2": "उपन्यास",
+          "option_3": "संस्मरण",
+          "option_4": "गीत",
+          "correct_answer": "4",
+          "note": "किताब में उनके सौ गीतों का संकलन और अनुवाद है।",
+          "source": "https://gulzaronline.com/2016/03/19/another-100-lyrics-upcoming-release/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "questions": [
+        {
+          "id": "gz-050",
+          "category": "सिनेमा",
+          "question": "«राज़ी» के कलाकारों की सूची में आलिया भट्ट के साथ कौन हैं?",
+          "option_1": "आयुष्मान खुराना",
+          "option_2": "विकी कौशल",
+          "option_3": "रणबीर कपूर",
+          "option_4": "राजकुमार राव",
+          "correct_answer": "2",
+          "note": "आधिकारिक ऑडियो क्रेडिट की सूची में आलिया और विकी दोनों हैं।",
+          "source": "https://gulzaronline.com/2018/04/18/raazi-audio-2018/"
+        },
+        {
+          "id": "gz-052",
+          "category": "गीत",
+          "question": "«चल जैसे रग़ों में ख़ून चले» किस फ़िल्म से जुड़ा है?",
+          "option_1": "सात ख़ून माफ़",
+          "option_2": "ख़ुफ़िया",
+          "option_3": "कमीने",
+          "option_4": "मटरू की बिजली का मंडोला",
+          "correct_answer": "2",
+          "note": "गीत का अलग पन्ना इसे 2023 की ख़ुफ़िया से जोड़ता है।",
+          "source": "https://gulzaronline.com/2023/10/25/khufiya-2023-chal-jaise-ragon-me-khoon-chale-vishal-gulzar/"
+        },
+        {
+          "id": "gz-068",
+          "category": "कविता",
+          "question": "«दो मासूम खुदा» में दोनों को कहाँ सोया हुआ बताया गया है?",
+          "option_1": "एक पुल के नीचे",
+          "option_2": "एक छत के नीचे",
+          "option_3": "एक पहाड़ी के नीचे",
+          "option_4": "एक झरने के नीचे",
+          "correct_answer": "4",
+          "note": "कविता के अंतिम दृश्य में वे एक बूढ़े झरने के नीचे सोए हैं।",
+          "source": "https://gulzaronline.com/2010/09/28/do-masoom-khuda-html/"
+        },
+        {
+          "id": "gz-054",
+          "category": "किताबें",
+          "question": "टैगोर की बाल कविताओं «शिशु» का गुलज़ार का हिंदी अनुवाद किस नाम से छपा?",
+          "option_1": "निंदिया चोर",
+          "option_2": "कुछ तो कहिए",
+          "option_3": "यार जुलाहे",
+          "option_4": "बाग़बान",
+          "correct_answer": "1",
+          "note": "निंदिया चोर, टैगोर के शिशु की बाल कविताओं का हिंदी रूप है।",
+          "source": "https://gulzaronline.com/2016/03/19/gulzar-translates-tagore-upcoming-release/"
+        },
+        {
+          "id": "gz-022",
+          "category": "गीत",
+          "question": "«जब कभी मुड़ के देखता हूँ मैं» का संगीत किसने दिया?",
+          "option_1": "राहुल देव बर्मन",
+          "option_2": "जयदेव वर्मा",
+          "option_3": "सलील चौधरी",
+          "option_4": "वनराज भाटिया",
+          "correct_answer": "4",
+          "note": "गीत का संगीत वनराज भाटिया ने तैयार किया।",
+          "source": "https://gulzaronline.com/2013/01/12/jab-kabhi-mud-ke-dekhta-hoon-main-hip-html/"
+        },
+        {
+          "id": "gz-061",
+          "category": "जीवन",
+          "question": "गुलज़ार ने किस बांग्ला कवि को अनुवाद के लिए सबसे कठिन बताया?",
+          "option_1": "सुभाष मुखोपाध्याय",
+          "option_2": "सुकुमार राय",
+          "option_3": "रवींद्रनाथ ठाकुर",
+          "option_4": "जीबनानंद दास",
+          "correct_answer": "4",
+          "note": "साक्षात्कार में जीबनानंद दास का नाम ख़ास तौर पर आता है।",
+          "source": "https://gulzaronline.com/2017/01/18/interview-a-mediator-between-cultures-the-hindu-2017/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "questions": [
+        {
+          "id": "gz-020",
+          "category": "सिनेमा",
+          "question": "2023 की फ़िल्म «सैम बहादुर» की निर्देशक कौन हैं?",
+          "option_1": "मेघना गुलज़ार",
+          "option_2": "रीमा कागती",
+          "option_3": "अश्विनी अय्यर तिवारी",
+          "option_4": "ज़ोया अख़्तर",
+          "correct_answer": "1",
+          "note": "फ़िल्म का निर्देशन मेघना गुलज़ार ने किया।",
+          "source": "https://gulzaronline.com/2023/11/26/sam-bahadur-2023-all-songs-juke-box/"
+        },
+        {
+          "id": "gz-028",
+          "category": "कविता",
+          "question": "“कितनी गिरहें अब बाकी हैं” «कितनी गिरहें खोली हैं मैने» में पायल कहाँ पहनी गई है?",
+          "option_1": "पाँव में",
+          "option_2": "बाँह में",
+          "option_3": "कमर में",
+          "option_4": "गले में",
+          "correct_answer": "1",
+          "note": "कविता की सूची में पायल पाँव में और कंगन बाँहों में हैं।",
+          "source": "https://gulzaronline.com/2009/03/08/gulzar-saabs-poem-on-womens-day-html/"
+        },
+        {
+          "id": "gz-090",
+          "category": "किताबें",
+          "question": "«दो मासूम खुदा» के पन्ने पर किस संग्रह में इसके छपने का ज़िक्र है?",
+          "option_1": "सस्पेक्टेड पोएम्स",
+          "option_2": "कुछ तो कहिए",
+          "option_3": "यार जुलाहे",
+          "option_4": "15-5-75",
+          "correct_answer": "4",
+          "note": "कविता वाले पन्ने में वाणी प्रकाशन के संग्रह 15-5-75 का उल्लेख है।",
+          "source": "https://gulzaronline.com/2010/09/28/do-masoom-khuda-html/"
+        },
+        {
+          "id": "gz-057",
+          "category": "गीत",
+          "question": "«दिलबरो» के गायन में हर्षदीप कौर और विभा सराफ़ के साथ कौन हैं?",
+          "option_1": "शंकर महादेवन",
+          "option_2": "अरिजीत सिंह",
+          "option_3": "सुखविंदर सिंह",
+          "option_4": "सिद्धार्थ महादेवन",
+          "correct_answer": "1",
+          "note": "ऑडियो के गीत-क्रेडिट में शंकर महादेवन भी गायक हैं।",
+          "source": "https://gulzaronline.com/2018/04/18/raazi-audio-2018/"
+        },
+        {
+          "id": "gz-010",
+          "category": "सिनेमा",
+          "question": "«आंधी» पर गुलज़ार की अपनी याद के अनुसार, «काली आंधी» के लेखक कौन थे?",
+          "option_1": "मोहन राकेश",
+          "option_2": "कमलेश्वर",
+          "option_3": "राजेंद्र यादव",
+          "option_4": "फणीश्वरनाथ रेणु",
+          "correct_answer": "2",
+          "note": "गुलज़ार के साक्षात्कार में कमलेश्वर इस उपन्यास के लेखक हैं।",
+          "source": "https://gulzaronline.com/2006/10/01/kaali-aandhi-se-pahle-aandhi/"
+        },
+        {
+          "id": "gz-081",
+          "category": "जीवन",
+          "question": "गुलज़ार ने बताया कि मलयालम कविता के अनुवाद में कौन उनकी मदद करते थे?",
+          "option_1": "विंदा करंदीकर",
+          "option_2": "के. सच्चिदानंदन",
+          "option_3": "जयंत महापात्र",
+          "option_4": "सुभाष मुखोपाध्याय",
+          "correct_answer": "2",
+          "note": "साक्षात्कार में मलयालम के लिए के. सच्चिदानंदन और ओड़िया के लिए जयंत महापात्र का ज़िक्र है।",
+          "source": "https://gulzaronline.com/2017/01/18/interview-a-mediator-between-cultures-the-hindu-2017/"
+        }
+      ]
+    }
+  ]
+}

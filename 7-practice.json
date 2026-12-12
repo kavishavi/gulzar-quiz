@@ -1,0 +1,76 @@
+{
+  "questions": [
+    {
+      "id": "gz-001",
+      "category": "गीत",
+      "question": "«जब कभी मुड़ के देखता हूँ मैं» किस फ़िल्म का गीत है?",
+      "option_1": "कथा",
+      "option_2": "जाने भी दो यारो",
+      "option_3": "हिप हिप हुर्रे",
+      "option_4": "चश्मे बद्दूर",
+      "correct_answer": "3",
+      "note": "यह गीत प्रकाश झा की फ़िल्म हिप हिप हुर्रे में है।",
+      "source": "https://gulzaronline.com/2013/01/12/jab-kabhi-mud-ke-dekhta-hoon-main-hip-html/"
+    },
+    {
+      "id": "gz-002",
+      "category": "कविता",
+      "question": "“सर्दी थी और कोहरा था” «दो मासूम खुदा» में किस शहर से लौटते समय का मंज़र है?",
+      "option_1": "शिमला",
+      "option_2": "दार्जिलिंग",
+      "option_3": "नैनीताल",
+      "option_4": "मसूरी",
+      "correct_answer": "1",
+      "note": "यह कविता शिमला से नीचे आते हुए दिखे एक दृश्य से शुरू होती है।",
+      "source": "https://gulzaronline.com/2010/09/28/do-masoom-khuda-html/"
+    },
+    {
+      "id": "gz-003",
+      "category": "किताबें",
+      "question": "गुलज़ार के उपन्यास «दो लोग» की मूल भाषा क्या है?",
+      "option_1": "पंजाबी",
+      "option_2": "बांग्ला",
+      "option_3": "हिंदी",
+      "option_4": "उर्दू",
+      "correct_answer": "4",
+      "note": "गुलज़ार ने उपन्यास मूल रूप से उर्दू में लिखा।",
+      "source": "https://gulzaronline.com/2017/11/05/do-log-two-books-2017/"
+    },
+    {
+      "id": "gz-004",
+      "category": "सिनेमा",
+      "question": "गुलज़ार की यादों के मुताबिक, विनोद खन्ना «परिचय» में किसके दोस्त बने थे?",
+      "option_1": "अमिताभ बच्चन",
+      "option_2": "जीतेंद्र",
+      "option_3": "संजीव कुमार",
+      "option_4": "धर्मेंद्र",
+      "correct_answer": "2",
+      "note": "गुलज़ार के अनुसार यह एक छोटी-सी भूमिका थी, जीतू यानी जीतेंद्र के दोस्त की।",
+      "source": "https://gulzaronline.com/2017/04/28/memoirs-vinod-khanna-was-a-restless-sort-of-a-spirit-2017/"
+    },
+    {
+      "id": "gz-005",
+      "category": "सिनेमा",
+      "question": "गुलज़ार ने शाद अली की किस फ़िल्म के संवाद लिखे?",
+      "option_1": "मक़बूल",
+      "option_2": "जाने-ए-मन",
+      "option_3": "साथिया",
+      "option_4": "ओमकारा",
+      "correct_answer": "3",
+      "note": "गुलज़ार ने शाद अली की फ़िल्म साथिया के संवाद लिखे।",
+      "source": "https://gulzaronline.com/2006/08/05/interview-i-wont-fulfil-expectations-in-expected-ways-ians-2006/"
+    },
+    {
+      "id": "gz-006",
+      "category": "जीवन",
+      "question": "गुलज़ार के अनुसार, बचपन में टैगोर की किस किताब का उर्दू अनुवाद पढ़ने से उनकी रुचि बदली?",
+      "option_1": "द गार्डनर",
+      "option_2": "द पोस्ट ऑफ़िस",
+      "option_3": "द होम ऐंड द वर्ल्ड",
+      "option_4": "द क्रेसेंट मून",
+      "correct_answer": "1",
+      "note": "तेरह साल की उम्र में उधार की लाइब्रेरी में उन्हें द गार्डनर का उर्दू अनुवाद मिला।",
+      "source": "https://gulzaronline.com/2017/01/18/interview-a-mediator-between-cultures-the-hindu-2017/"
+    }
+  ]
+}
