@@ -1616,6 +1616,545 @@
           "source": "https://gulzaronline.com/2018/04/18/raazi-audio-2018/"
         }
       ]
+    },
+    {
+      "date": "2027-01-03",
+      "questions": [
+        {
+          "id": "gz-133",
+          "category": "कविता",
+          "question": "«किसी भी सम्त चला» में दूर से सराय जैसी दिखने वाली जगह पर पहुँचकर वक्ता को क्या मिलता है?",
+          "option_1": "धुएँ के गुबार",
+          "option_2": "बादलों के टुकड़े",
+          "option_3": "रेत के बगूले",
+          "option_4": "पत्थरों के ढेर",
+          "correct_answer": "3",
+          "note": "वहाँ ठहरने की जगह नहीं, रेत के बगूले हैं।",
+          "source": "https://www.rekhta.org/nazms/kisii-bhii-samt-chalaa-kisii-bhii-samt-chalaa-faasle-na-khatm-hue-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-134",
+          "category": "कविता",
+          "question": "«आदत» में किस शारीरिक क्रिया को एक अजीब आदत कहा गया है?",
+          "option_1": "आँखें मलना",
+          "option_2": "साँस लेना",
+          "option_3": "हाथ धोना",
+          "option_4": "सर झुकाना",
+          "correct_answer": "2",
+          "note": "नज़्म साँस लेने और जीते जाने की आदत पर सवाल करती है।",
+          "source": "https://www.rekhta.org/nazms/aadat-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-135",
+          "category": "कविता",
+          "question": "«आदमी बुलबुला है» में बहते हुए आदमी को आख़िर में किसकी हथेली पर दिखाया गया है?",
+          "option_1": "समुंदर की",
+          "option_2": "वक़्त की",
+          "option_3": "धरती की",
+          "option_4": "किस्मत की",
+          "correct_answer": "2",
+          "note": "कविता के अंत में समय की हथेली का बिंब आता है।",
+          "source": "https://www.rekhta.org/nazms/aadmii-bulbula-hai-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-136",
+          "category": "कविता",
+          "question": "«मैं काएनात में» में सितारों के बीच भटकते वक्ता की तुलना किससे है?",
+          "option_1": "उलझी हुई किरण से",
+          "option_2": "टूटते तारे",
+          "option_3": "उड़ती राख",
+          "option_4": "खोए बादल से",
+          "correct_answer": "1",
+          "note": "वक्ता ख़ुद को धुएँ और धूल में उलझी किरण जैसा बताता है।",
+          "source": "https://www.rekhta.org/nazms/main-kaaenaat-men-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-137",
+          "category": "कविता",
+          "question": "«उर्दू ज़बाँ» में शब्दों का स्वाद घुलने की तुलना पान में क्या घुलने से की गई है?",
+          "option_1": "सुपारी",
+          "option_2": "इलायची",
+          "option_3": "गुलकंद",
+          "option_4": "क़िमाम",
+          "correct_answer": "4",
+          "note": "क़िमाम का बिंब उर्दू के लफ़्ज़ों की लज़्ज़त बताने के लिए है।",
+          "source": "https://www.rekhta.org/nazms/urdu-zabaan-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-138",
+          "category": "गीत",
+          "question": "यश राज फ़िल्म्स के अनुसार, «छल्ला» के गायक कौन हैं?",
+          "option_1": "मीका सिंह",
+          "option_2": "अमित त्रिवेदी",
+          "option_3": "के. के.",
+          "option_4": "रब्बी शेरगिल",
+          "correct_answer": "4",
+          "note": "«जब तक है जान» के गीत-पन्ने पर रब्बी का नाम गायक के रूप में है।",
+          "source": "https://www.yashrajfilms.com/music/jab-tak-hai-jaan/challa-song-lyrics"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "questions": [
+        {
+          "id": "gz-139",
+          "category": "कविता",
+          "question": "«शहतूत की शाख़ पे» में शाख़ पर बैठा जीव क्या बुनता है?",
+          "option_1": "रेशम के धागे",
+          "option_2": "ऊन की बहुत मोटी रस्सी",
+          "option_3": "पत्तों की हरी बुनी चटाई",
+          "option_4": "सूती कपड़े के पुराने टुकड़े",
+          "correct_answer": "1",
+          "note": "कविता में रेशम के धागे बुनने वाला अपने ही धागों में घिरता जाता है।",
+          "source": "https://www.rekhta.org/nazms/shahtuut-kii-shaakh-pe-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-140",
+          "category": "कविता",
+          "question": "«किताबें» में किताबों की संगत में कटने वाली शामें अब कहाँ बीतती हैं?",
+          "option_1": "कम्प्यूटर के पर्दों पर",
+          "option_2": "रेडियो के सामने",
+          "option_3": "सिनेमा के परदे पर",
+          "option_4": "अख़बार के पन्नों में",
+          "correct_answer": "1",
+          "note": "कविता में किताबों की जगह कम्प्यूटर का पर्दा लेता दिखता है।",
+          "source": "https://www.rekhta.org/nazms/kitaaben-kitaaben-jhaanktii-hain-band-almaarii-ke-shiishon-se-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-141",
+          "category": "कविता",
+          "question": "«सीलन» में गीली सोचों से क्या टपक रहा है?",
+          "option_1": "पुराने ख़त",
+          "option_2": "अनकहे सवाल",
+          "option_3": "नए सपने",
+          "option_4": "उदास यादें",
+          "correct_answer": "4",
+          "note": "बाहर की बारिश का असर कविता में भीतर की यादों तक पहुँचता है।",
+          "source": "https://www.rekhta.org/nazms/siilan-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-142",
+          "category": "गीत",
+          "question": "«जब तक है जान» की «हीर» किस गायिका ने गाई?",
+          "option_1": "शिल्पा राव",
+          "option_2": "नीति मोहन",
+          "option_3": "हर्षदीप कौर",
+          "option_4": "कविता सेठ",
+          "correct_answer": "3",
+          "note": "यश राज फ़िल्म्स के गीत-पन्ने पर हर्षदीप कौर को गायन का श्रेय है।",
+          "source": "https://www.yashrajfilms.com/music/jab-tak-hai-jaan/heer-song-lyrics"
+        },
+        {
+          "id": "gz-143",
+          "category": "कविता",
+          "question": "«रात» में शब निशानी के तौर पर दहलीज़ पर क्या छोड़ना चाहती है?",
+          "option_1": "एक ख़त",
+          "option_2": "एक दीया",
+          "option_3": "एक पत्थर",
+          "option_4": "एक फूल",
+          "correct_answer": "2",
+          "note": "शब बीते दिन को दफ़्न करके उसकी निशानी के तौर पर दिया रखना चाहती है।",
+          "source": "https://www.rekhta.org/nazms/raat-mirii-dahliiz-par-baithii-huii-zaanuu-pe-sar-rakkhe-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-144",
+          "category": "कविता",
+          "question": "«खंडर» में हथेलियों से क्या गिरने का बिंब है?",
+          "option_1": "चूड़ियाँ",
+          "option_2": "राख",
+          "option_3": "मेहंदी",
+          "option_4": "फूलों की पंखुड़ियाँ",
+          "correct_answer": "3",
+          "note": "कविता में खंडरों के बिंबों के बीच हथेलियों से मेहंदी गिरती है।",
+          "source": "https://www.rekhta.org/nazms/khandar-gulzar-nazms?lang=hi"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "questions": [
+        {
+          "id": "gz-145",
+          "category": "गीत",
+          "question": "«साँस» में श्रेया घोषाल के साथ पुरुष स्वर किसका है?",
+          "option_1": "मोहित चौहान",
+          "option_2": "अरिजीत सिंह",
+          "option_3": "जावेद अली",
+          "option_4": "सोनू निगम",
+          "correct_answer": "1",
+          "note": "गीत के पन्ने पर श्रेया घोषाल और मोहित चौहान दोनों के नाम हैं।",
+          "source": "https://www.yashrajfilms.com/music/jab-tak-hai-jaan/saans-song-lyrics"
+        },
+        {
+          "id": "gz-146",
+          "category": "गीत",
+          "question": "«जिया रे» में नीति मोहन के साथ किसे गायन का श्रेय दिया गया है?",
+          "option_1": "शिल्पा राव",
+          "option_2": "सफ़िया अशरफ़",
+          "option_3": "श्वेता पंडित",
+          "option_4": "अदिति सिंह शर्मा",
+          "correct_answer": "2",
+          "note": "यश राज फ़िल्म्स के गीत-पन्ने पर नीति मोहन और सफ़िया अशरफ़ का नाम है।",
+          "source": "https://www.yashrajfilms.com/music/jab-tak-hai-jaan/jiya-re-song-lyrics"
+        },
+        {
+          "id": "gz-147",
+          "category": "गीत",
+          "question": "«कजरारे» के गायन में शंकर महादेवन और जावेद अली के साथ कौन हैं?",
+          "option_1": "सुनिधि चौहान",
+          "option_2": "अलीशा चिनॉय",
+          "option_3": "महालक्ष्मी अय्यर",
+          "option_4": "कविता कृष्णमूर्ति",
+          "correct_answer": "2",
+          "note": "यश राज फ़िल्म्स के गीत-पन्ने पर तीनों के नाम हैं।",
+          "source": "https://www.yashrajfilms.com/music/bunty-aur-babli/kajra-re-song-lyrics"
+        },
+        {
+          "id": "gz-148",
+          "category": "गीत",
+          "question": "«बोल ना हल्के हल्के» में राहत फ़तेह अली ख़ान के साथ किसकी आवाज़ है?",
+          "option_1": "साधना सरगम",
+          "option_2": "अलका याज्ञनिक",
+          "option_3": "श्रेया घोषाल",
+          "option_4": "महालक्ष्मी अय्यर",
+          "correct_answer": "4",
+          "note": "यश राज फ़िल्म्स के गीत-पन्ने पर दोनों को गायन का श्रेय है।",
+          "source": "https://www.yashrajfilms.com/music/jhoom-barabar-jhoom/bol-na-halke-halke-song-lyrics"
+        },
+        {
+          "id": "gz-149",
+          "category": "गीत",
+          "question": "«इश्क़ शावा» में शिल्पा राव के साथ कौन गाते हैं?",
+          "option_1": "मोहित चौहान",
+          "option_2": "राहत फ़तेह अली ख़ान",
+          "option_3": "विशाल ददलानी",
+          "option_4": "राघव माथुर",
+          "correct_answer": "4",
+          "note": "यश राज फ़िल्म्स के गीत-पन्ने पर राघव माथुर और शिल्पा राव का नाम है।",
+          "source": "https://www.yashrajfilms.com/music/jab-tak-hai-jaan/ishq-shava-song-lyrics"
+        },
+        {
+          "id": "gz-150",
+          "category": "गीत",
+          "question": "«धड़क धड़क» में उदित नारायण और सुनिधि चौहान के साथ तीसरी आवाज़ किसकी है?",
+          "option_1": "अलीशा चिनॉय",
+          "option_2": "महालक्ष्मी अय्यर",
+          "option_3": "निहिरा जोशी",
+          "option_4": "श्वेता पंडित",
+          "correct_answer": "3",
+          "note": "यश राज फ़िल्म्स ने निहिरा जोशी समेत तीन गायकों के नाम दिए हैं।",
+          "source": "https://www.yashrajfilms.com/music/bunty-aur-babli/dhadak-dhadak-song-lyrics"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "questions": [
+        {
+          "id": "gz-151",
+          "category": "किताबें",
+          "question": "«केज्ड… मेमोरीज़ हैव नेम्स» में गुलज़ार किस रूप में अपने जीवन की यादें लिखते हैं?",
+          "option_1": "पत्रों के संकलन में",
+          "option_2": "फ़िल्मी संवादों में",
+          "option_3": "कविता के रूप में",
+          "option_4": "लेखों की शृंखला में",
+          "correct_answer": "3",
+          "note": "प्रकाशक इसे पद्य में लिखी आत्मकथा के रूप में पेश करता है।",
+          "source": "https://penguin.co.in/book/caged"
+        },
+        {
+          "id": "gz-152",
+          "category": "किताबें",
+          "question": "«एक्चुअली… आई मेट देम» किस तरह की किताब है?",
+          "option_1": "संस्मरण",
+          "option_2": "कविता-संग्रह",
+          "option_3": "लघु उपन्यास",
+          "option_4": "नाटक",
+          "correct_answer": "1",
+          "note": "गुलज़ार इसमें अपने फ़िल्मी और साहित्यिक परिचितों की यादें लिखते हैं।",
+          "source": "https://penguin.co.in/book/actually-i-met-them"
+        },
+        {
+          "id": "gz-153",
+          "category": "किताबें",
+          "question": "«ग्रीन पोएम्स» के परिचय में कविता का मुख्य संसार किससे जुड़ा है?",
+          "option_1": "मंच और संगीत से",
+          "option_2": "नदियों और जंगलों से",
+          "option_3": "बाज़ार और व्यापार से",
+          "option_4": "शहर और यातायात से",
+          "correct_answer": "2",
+          "note": "शीर्षक और परिचय में नदियाँ, जंगल और धरती की सुंदरता प्रमुख हैं।",
+          "source": "https://penguin.co.in/book/green-poems"
+        },
+        {
+          "id": "gz-154",
+          "category": "किताबें",
+          "question": "«89 ऑटम्स ऑफ़ पोएम्स» में गुलज़ार के कितने पुराने कविता-संग्रह एक साथ आए हैं?",
+          "option_1": "दो",
+          "option_2": "चार",
+          "option_3": "पाँच",
+          "option_4": "तीन",
+          "correct_answer": "4",
+          "note": "इस खंड में «सेलेक्टेड», «नेग्लेक्टेड» और «सस्पेक्टेड पोएम्स» साथ रखे गए हैं।",
+          "source": "https://penguin.co.in/book/89-autumns-of-poems"
+        },
+        {
+          "id": "gz-155",
+          "category": "किताबें",
+          "question": "पेंगुइन की पुस्तक-सूचना के अनुसार «हाफ़ अ रुपी: स्टोरीज़» में कितनी कहानियाँ हैं?",
+          "option_1": "25",
+          "option_2": "15",
+          "option_3": "21",
+          "option_4": "30",
+          "correct_answer": "1",
+          "note": "प्रकाशक के अनुसार इस संग्रह में पच्चीस कहानियाँ हैं।",
+          "source": "https://penguin.co.in/book/half-a-rupee"
+        },
+        {
+          "id": "gz-156",
+          "category": "किताबें",
+          "question": "प्रकाशक के अनुसार «नेग्लेक्टेड पोएम्स» में कितनी कविताएँ हैं?",
+          "option_1": "50",
+          "option_2": "70",
+          "option_3": "60",
+          "option_4": "80",
+          "correct_answer": "3",
+          "note": "प्रकाशक इस किताब को साठ कविताओं का संग्रह बताता है।",
+          "source": "https://penguin.co.in/book/neglected-poems"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "questions": [
+        {
+          "id": "gz-157",
+          "category": "किताबें",
+          "question": "«फ़्रॉम द फ़ुटपाथ» मूल रूप से किस कहानी-संग्रह से ली गई है?",
+          "option_1": "नेग्लेक्टेड पोएम्स",
+          "option_2": "ग्रीन पोएम्स",
+          "option_3": "एक्चुअली… आई मेट देम",
+          "option_4": "हाफ़ अ रुपी: स्टोरीज़",
+          "correct_answer": "4",
+          "note": "पेंगुइन इसे «हाफ़ अ रुपी: स्टोरीज़» की एक अलग से प्रकाशित कहानी बताता है।",
+          "source": "https://penguin.co.in/book/from-the-footpath"
+        },
+        {
+          "id": "gz-158",
+          "category": "सिनेमा",
+          "question": "गुलज़ार की «अंगूर» शेक्सपियर के किस नाटक पर आधारित है?",
+          "option_1": "द टेम्पेस्ट",
+          "option_2": "ट्वेल्फ़्थ नाइट",
+          "option_3": "द कॉमेडी ऑफ़ एरर्स",
+          "option_4": "अ मिडसमर नाइट्स ड्रीम",
+          "correct_answer": "3",
+          "note": "दो जोड़ी जुड़वाँ पात्रों की ग़लत पहचान इस रूपांतर का आधार है।",
+          "source": "https://globalshakespeares.mit.edu/angoor-gulzar-1982/"
+        },
+        {
+          "id": "gz-159",
+          "category": "सिनेमा",
+          "question": "«परिचय» किस बांग्ला उपन्यास का फ़िल्मी रूपांतर है?",
+          "option_1": "पथेर पांचाली",
+          "option_2": "रंगीन उत्तरायण",
+          "option_3": "घरे बाइरे",
+          "option_4": "अरण्येर दिनरात्रि",
+          "correct_answer": "2",
+          "note": "फ़िल्म राजकुमार मित्र के उपन्यास पर आधारित है।",
+          "source": "https://indianexpress.com/article/entertainment/bollywood/streaming-guide-gulzar-movies-5992646/"
+        },
+        {
+          "id": "gz-160",
+          "category": "सिनेमा",
+          "question": "गुलज़ार ने «कोशिश» किस जापानी फ़िल्म से प्रेरित होकर बनाई?",
+          "option_1": "हैपिनेस ऑफ़ अस अलोन",
+          "option_2": "टोक्यो स्टोरी",
+          "option_3": "इकिरू",
+          "option_4": "द ह्यूमन कंडीशन",
+          "correct_answer": "1",
+          "note": "«कोशिश» के परिचय में «Happiness of Us Alone» को प्रेरणा बताया गया है।",
+          "source": "https://indianexpress.com/article/entertainment/bollywood/streaming-guide-gulzar-movies-5992646/"
+        },
+        {
+          "id": "gz-161",
+          "category": "किताबें",
+          "question": "पेंगुइन के «त्रिवेणी» परिचय में गंगा और यमुना के साथ किस पौराणिक नदी का नाम है?",
+          "option_1": "गोदावरी",
+          "option_2": "सरस्वती",
+          "option_3": "नर्मदा",
+          "option_4": "कावेरी",
+          "correct_answer": "2",
+          "note": "प्रकाशक तीन नदियों के संगम से इस काव्य-रूप का नाम समझाता है।",
+          "source": "https://penguin.co.in/book/triveni"
+        },
+        {
+          "id": "gz-162",
+          "category": "सिनेमा",
+          "question": "«मेरे अपने» किस बांग्ला फ़िल्म का हिंदी रूपांतर है?",
+          "option_1": "चारुलता",
+          "option_2": "देवी",
+          "option_3": "सात पाके बाँधा",
+          "option_4": "आपनजन",
+          "correct_answer": "4",
+          "note": "फ़िल्म परिचय «मेरे अपने» को 1968 की बांग्ला फ़िल्म «आपनजन» का रूपांतर बताता है।",
+          "source": "https://indianexpress.com/article/entertainment/bollywood/streaming-guide-gulzar-movies-5992646/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "questions": [
+        {
+          "id": "gz-163",
+          "category": "सिनेमा",
+          "question": "«मौसम» के लिए किस अभिनेत्री ने सर्वश्रेष्ठ अभिनेत्री का राष्ट्रीय फ़िल्म पुरस्कार जीता?",
+          "option_1": "शर्मिला टैगोर",
+          "option_2": "राखी गुलज़ार",
+          "option_3": "जया भादुड़ी",
+          "option_4": "वहीदा रहमान",
+          "correct_answer": "1",
+          "note": "«मौसम» में शर्मिला टैगोर के अभिनय को राष्ट्रीय पुरस्कार मिला।",
+          "source": "https://indianexpress.com/article/entertainment/bollywood/streaming-guide-gulzar-movies-5992646/"
+        },
+        {
+          "id": "gz-164",
+          "category": "सिनेमा",
+          "question": "«नमकीन» किस कहानी पर आधारित है?",
+          "option_1": "अकाल बसंत",
+          "option_2": "काबुलीवाला",
+          "option_3": "दुःख का अधिकार",
+          "option_4": "उसने कहा था",
+          "correct_answer": "1",
+          "note": "«अकाल बसंत» बांग्ला लेखक समरेश बसु की कहानी है।",
+          "source": "https://indianexpress.com/article/entertainment/bollywood/streaming-guide-gulzar-movies-5992646/"
+        },
+        {
+          "id": "gz-165",
+          "category": "जीवन",
+          "question": "भारत सरकार ने गुलज़ार को किस वर्ष का दादासाहेब फाल्के पुरस्कार दिया?",
+          "option_1": "2004",
+          "option_2": "2010",
+          "option_3": "2015",
+          "option_4": "2013",
+          "correct_answer": "4",
+          "note": "घोषणा अप्रैल 2014 में हुई, लेकिन पुरस्कार 2013 के लिए था।",
+          "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=104826"
+        },
+        {
+          "id": "gz-166",
+          "category": "सिनेमा",
+          "question": "सरकारी फ़िल्म परिचय के अनुसार गुलज़ार ने किस शायर पर टीवी शृंखला बनाई?",
+          "option_1": "मीर तक़ी मीर",
+          "option_2": "दाग़ देहलवी",
+          "option_3": "मिर्ज़ा ग़ालिब",
+          "option_4": "अकबर इलाहाबादी",
+          "correct_answer": "3",
+          "note": "सरकारी परिचय «मिर्ज़ा ग़ालिब» को गुलज़ार की टीवी शृंखलाओं में गिनाता है।",
+          "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=104826"
+        },
+        {
+          "id": "gz-167",
+          "category": "जीवन",
+          "question": "रेख़्ता की जीवनी के अनुसार गुलज़ार का जन्म किस जगह हुआ?",
+          "option_1": "लाहौर",
+          "option_2": "दीना",
+          "option_3": "अमृतसर",
+          "option_4": "रावलपिंडी",
+          "correct_answer": "2",
+          "note": "रेख़्ता जन्मस्थान दीना, झेलम, पंजाब दर्ज करता है।",
+          "source": "https://www.rekhta.org/poets/gulzar/profile?lang=hi"
+        },
+        {
+          "id": "gz-168",
+          "category": "सिनेमा",
+          "question": "«इजाज़त» में अलग हो चुके सुधा और महेंद्र बरसों बाद कहाँ मिलते हैं?",
+          "option_1": "अदालत के बाहर",
+          "option_2": "अस्पताल के कमरे में",
+          "option_3": "रेलवे स्टेशन पर",
+          "option_4": "पुराने होटल में",
+          "correct_answer": "3",
+          "note": "रेलवे स्टेशन की मुलाक़ात पुराने रिश्ते की यादें खोलती है।",
+          "source": "https://scroll.in/reel/973034/in-gulzars-cinema-estranged-lovers-joie-de-vivre-and-great-songs"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "questions": [
+        {
+          "id": "gz-169",
+          "category": "जीवन",
+          "question": "गुलज़ार को पद्म भूषण किस वर्ष मिला?",
+          "option_1": "1999",
+          "option_2": "2004",
+          "option_3": "2001",
+          "option_4": "2008",
+          "correct_answer": "2",
+          "note": "भारत सरकार ने उनके पद्म भूषण का वर्ष 2004 दर्ज किया है।",
+          "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=104826"
+        },
+        {
+          "id": "gz-170",
+          "category": "जीवन",
+          "question": "«जय हो» के लिए ऑस्कर के बाद 2010 में गुलज़ार को कौन-सा अंतरराष्ट्रीय पुरस्कार मिला?",
+          "option_1": "ग्रैमी पुरस्कार",
+          "option_2": "एमी पुरस्कार",
+          "option_3": "बाफ़्टा पुरस्कार",
+          "option_4": "गोल्डन ग्लोब",
+          "correct_answer": "1",
+          "note": "भारत सरकार की घोषणा में गीत के लिए 2010 का ग्रैमी दर्ज है।",
+          "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=104826"
+        },
+        {
+          "id": "gz-171",
+          "category": "जीवन",
+          "question": "गुलज़ार ने अपने साक्षात्कार में बताया कि आम तौर पर वे सुबह कितने बजे तक लिखने-पढ़ने की मेज़ पर होते हैं?",
+          "option_1": "साढ़े नौ बजे",
+          "option_2": "साढ़े ग्यारह बजे",
+          "option_3": "दोपहर बारह बजे",
+          "option_4": "साढ़े दस बजे",
+          "correct_answer": "4",
+          "note": "उन्होंने कहा कि वे दिन का पहला हिस्सा पढ़ने या लिखने के लिए रखते हैं।",
+          "source": "https://gulzaronline.com/2017/01/18/interview-a-mediator-between-cultures-the-hindu-2017/"
+        },
+        {
+          "id": "gz-172",
+          "category": "जीवन",
+          "question": "2017 के जयपुर साहित्य उत्सव में «सस्पेक्टेड पोएट्री» सत्र किस मंच पर हुआ?",
+          "option_1": "फ़्रंट लॉन",
+          "option_2": "चार बाग़",
+          "option_3": "दरबार हॉल",
+          "option_4": "बैक लॉन",
+          "correct_answer": "2",
+          "note": "सत्र की सूचना में स्थल चार बाग़ दिया गया है।",
+          "source": "https://gulzaronline.com/2017/01/24/jlf-2017-session-video-suspected-poetry/"
+        },
+        {
+          "id": "gz-173",
+          "category": "जीवन",
+          "question": "गुलज़ार को साहित्य अकादेमी पुरस्कार किस साल मिला?",
+          "option_1": "1998",
+          "option_2": "2000",
+          "option_3": "2002",
+          "option_4": "2006",
+          "correct_answer": "3",
+          "note": "भारत सरकार के परिचय में साहित्य अकादेमी पुरस्कार का वर्ष 2002 है।",
+          "source": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=104826"
+        },
+        {
+          "id": "gz-174",
+          "category": "जीवन",
+          "question": "गुलज़ार के टैगोर-अनुवादों पर बने संगीत एल्बम के संगीतकार कौन थे?",
+          "option_1": "विशाल भारद्वाज",
+          "option_2": "अमित त्रिवेदी",
+          "option_3": "सलीम मर्चेंट",
+          "option_4": "शांतनु मोइत्रा",
+          "correct_answer": "4",
+          "note": "साक्षात्कार के अनुसार एल्बम में शांतनु मोइत्रा के साथ श्रेया घोषाल और शान जुड़े थे।",
+          "source": "https://gulzaronline.com/2017/01/18/interview-a-mediator-between-cultures-the-hindu-2017/"
+        }
+      ]
     }
   ]
 }
