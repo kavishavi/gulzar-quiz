@@ -1,6 +1,6 @@
 /* Qwizbook integration for दैनिक गुलज़ार क्विज़.
    When today's set is finished, the score posts once to the Qwizbook feed
-   (kavishavi.github.io/quizbook). Additive only: no game code, questions,
+   (qwizbook.com). Additive only: no game code, questions,
    scoring, stats or streaks are touched. Practice and past-day sets never
    post. One display name is asked once and saved in the browser (shared with
    the other quizzes); only the name and the score are sent.
@@ -10,12 +10,12 @@
   'use strict';
   var IN_FRAME = (function () { try { return window.self !== window.top; } catch (e) { return true; } })();
   var QUIZ = 'gulzar-quiz';
-  var FEED = 'https://kavishavi.github.io/quizbook/#post-gulzar-quiz';
+  var FEED = 'https://qwizbook.com/#post-gulzar-quiz';
 
   /* --- In-frame: never navigate the frame --- */
   function tellParent(href) {
     var u; try { u = new URL(href); } catch (e) { return false; }
-    if (u.origin !== 'https://kavishavi.github.io' || u.pathname !== '/quizbook/') return false;
+    if (!((u.origin === 'https://qwizbook.com' && u.pathname === '/') || (u.origin === 'https://kavishavi.github.io' && (u.pathname === '/quizbook/' || u.pathname === '/qwizbook/')))) return false;
     var id = u.hash.indexOf('#post-') === 0 ? u.hash.slice(6) : '';
     var msg = id === QUIZ ? {qb:1,nav:'results',id:QUIZ} : id ? {qb:1,nav:'quiz',id:id} : {qb:1,nav:'quizzes'};
     window.parent.postMessage(msg, 'https://kavishavi.github.io');

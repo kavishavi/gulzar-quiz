@@ -101,7 +101,7 @@
   $('prev').onclick=()=>show(index-1);$('next').onclick=()=>show(index+1);
   $('help').onclick=()=>$('help-panel').showModal();
   $('menu').onclick=()=>$('menu-panel').showModal();
-  for(const [name,slug] of games){const li=named('li'), a=named('a','',name);a.href=`https://kavishavi.github.io/quizbook/#post-${slug}`;li.append(a);$('games').append(li)}
+  for(const [name,slug] of games){const li=named('li'), a=named('a','',name);a.href=`https://qwizbook.com/#post-${slug}`;li.append(a);$('games').append(li)}
   $('archive-button').onclick=()=>$('archive-panel').showModal();
   $('archive-play').onclick=()=>{if($('archive-select').value)go(href($('archive-select').value))};
   $('archive-today').onclick=()=>go(href());
