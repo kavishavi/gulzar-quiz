@@ -116,7 +116,7 @@
     dates=bank.days.map(d=>d.date).filter(d=>d<today).sort().reverse();
     $('archive-select').replaceChildren(...dates.map(d=>{const o=named('option','',label(d));o.value=d;return o}));$('archive-play').disabled=!dates.length;$('archive-select').disabled=!dates.length;
     if(!dates.length)$('archive-note').textContent='अभी कोई पुरानी क्विज़ नहीं है।';
-    if(practice||preview){$('mode').textContent=preview?'निजी झलक। स्कोर Quizbook पर नहीं भेजा जाता।':'अभ्यास। स्कोर Quizbook पर नहीं भेजा जाता।';$('mode').hidden=false}
+    if(practice||preview){$('mode').textContent=preview?'निजी झलक। स्कोर Qwizbook पर नहीं भेजा जाता।':'अभ्यास। स्कोर Qwizbook पर नहीं भेजा जाता।';$('mode').hidden=false}
     if(preview)$('archive-button').hidden=true;
     qs=practice?(preview?window.GULZAR_PRACTICE:await fetch('./practice.json').then(r=>r.json())).questions:((!past || date<today)?bank.days.find(d=>d.date===date)?.questions:null);
     if(qs?.length!==6){$('status').textContent='इस तारीख़ की क्विज़ उपलब्ध नहीं है।';return}

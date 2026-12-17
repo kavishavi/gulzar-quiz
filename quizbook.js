@@ -1,10 +1,10 @@
-/* Quizbook integration for दैनिक गुलज़ार क्विज़.
-   When today's set is finished, the score posts once to the Quizbook feed
+/* Qwizbook integration for दैनिक गुलज़ार क्विज़.
+   When today's set is finished, the score posts once to the Qwizbook feed
    (kavishavi.github.io/quizbook). Additive only: no game code, questions,
    scoring, stats or streaks are touched. Practice and past-day sets never
    post. One display name is asked once and saved in the browser (shared with
    the other quizzes); only the name and the score are sent.
-   Inside the Quizbook embed, links message the Quizbook page (which moves
+   Inside the Qwizbook embed, links message the Qwizbook page (which moves
    within itself) instead of navigating the frame. */
 (function () {
   'use strict';
@@ -21,12 +21,12 @@
     window.parent.postMessage(msg, 'https://kavishavi.github.io');
     return true;
   }
-  /* After a post or removal, ask the Quizbook page to refetch results right away. */
+  /* After a post or removal, ask the Qwizbook page to refetch results right away. */
   function tellParentRefresh() {
     try { window.parent.postMessage({ qb: 1, nav: 'refresh', id: QUIZ }, 'https://kavishavi.github.io'); } catch (e) {}
   }
   if (IN_FRAME) {
-    /* The fixed "All quizzes" pill duplicates Quizbook's own quiz bar -
+    /* The fixed "All quizzes" pill duplicates Qwizbook's own quiz bar -
        hide it inside the embed (standalone keeps it). */
     var stq = document.createElement('style');
     stq.textContent = '.all-games,#archive-button{display:none!important}.quiz-container{margin:0 auto!important;padding:34px 4px 4px!important;border:0!important;box-shadow:none!important;border-radius:0!important}.app-title{display:none!important}.header-top{margin-bottom:0!important}.stats-dashboard-container{padding:2px 6px!important;margin-bottom:4px!important}.stat-value{font-size:.8rem!important}.stat-label{font-size:.45rem!important}.progress-navigation{gap:10px!important;margin:0 0 4px!important}.dot{width:26px!important;height:26px!important;font-size:.75rem!important}.dot.active{transform:none!important;box-shadow:none!important}.dot.active:after{display:none!important}.questions-container{padding:0!important}.question-box{padding:6px!important}.category-tag{margin-bottom:2px!important;font-size:.55rem!important}.question-text{font-size:1rem!important;line-height:1.35!important;margin:4px 0 8px!important}.options-list{gap:6px!important}.option{padding:7px 10px!important;font-size:.9rem!important}.option-label{width:20px!important;height:20px!important;margin-right:8px!important;font-size:.7rem!important}.submit-button{height:38px!important;margin-top:6px!important;font-size:.9rem!important}.quiz-nav-buttons{margin-top:6px!important}.nav-btn{height:32px!important;font-size:.8rem!important;box-shadow:none!important}#kvHelpBtn{top:4px!important;left:4px!important;padding:3px 9px!important;font-size:11px!important}.stats-dashboard-container,.header-section{display:none!important}';
@@ -111,7 +111,7 @@
     } catch (e) { return null; }
   }
 
-  /* --- This puzzle's Quizbook scores, on the results screen --- */
+  /* --- This puzzle's Qwizbook scores, on the results screen --- */
   var feedCache = { ts: 0, rows: null };
   function fetchPuzzle(cb) {
     var now = Date.now();
@@ -225,8 +225,8 @@
     var card = document.createElement('div');
     card.style.cssText = 'background:#fff;color:#1a1a2e;border-radius:12px;padding:18px;width:100%;max-width:320px;font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.3);';
     card.innerHTML =
-      '<div style="font-weight:700;font-size:16px;margin-bottom:6px;">Quizbook पर स्कोर डालें</div>' +
-      '<div style="color:#6b7280;font-size:13px;margin-bottom:10px;">नाम सहेजने के बाद आपका स्कोर अपने आप पोस्ट होगा। नाम और स्कोर Quizbook पर सभी को दिखेंगे। वह नाम चुनें जो आप दिखाना चाहते हैं:</div>' +
+      '<div style="font-weight:700;font-size:16px;margin-bottom:6px;">Qwizbook पर स्कोर डालें</div>' +
+      '<div style="color:#6b7280;font-size:13px;margin-bottom:10px;">नाम सहेजने के बाद आपका स्कोर अपने आप पोस्ट होगा। नाम और स्कोर Qwizbook पर सभी को दिखेंगे। वह नाम चुनें जो आप दिखाना चाहते हैं:</div>' +
       '<input id="qbNameInput" maxlength="30" placeholder="आपका नाम" style="width:100%;box-sizing:border-box;padding:10px;border:1px solid #d3d6da;border-radius:8px;font-size:15px;">' +
       '<div style="display:flex;gap:8px;margin-top:12px;">' +
       '<button id="qbNameSave" type="button" style="flex:1;background:#538d4e;color:#fff;border:none;border-radius:8px;padding:10px;font-weight:700;font-size:15px;cursor:pointer;">सहेजें</button>' +
@@ -308,17 +308,17 @@
         if (posting) {
           line.appendChild(document.createTextNode('स्कोर भेजा जा रहा है…'));
         } else if (p && p.id) {
-          line.appendChild(document.createTextNode('स्कोर Quizbook पर आ गया।'));
+          line.appendChild(document.createTextNode('स्कोर Qwizbook पर आ गया।'));
           line.appendChild(link('देखें', FEED));
           line.appendChild(link('हटाएँ', null, removePost));
         } else if (ls(removedKey())) {
-          line.appendChild(document.createTextNode('स्कोर Quizbook पर नहीं गया।'));
+          line.appendChild(document.createTextNode('स्कोर Qwizbook पर नहीं गया।'));
           line.appendChild(link('स्कोर डालें', null, function () { lsdel(removedKey()); post(); }));
         } else if (ls('qb_name')) {
           line.appendChild(document.createTextNode('स्कोर नहीं भेजा जा सका।'));
           line.appendChild(link('फिर कोशिश करें', null, post));
         } else {
-          line.appendChild(document.createTextNode('अपना स्कोर Quizbook पर डालें।'));
+          line.appendChild(document.createTextNode('अपना स्कोर Qwizbook पर डालें।'));
           line.appendChild(link('स्कोर डालें', null, post));
         }
         var box = line.nextElementSibling && line.nextElementSibling.id === 'qbFeedBox' ? line.nextElementSibling : null;
@@ -328,7 +328,7 @@
           box.style.cssText = 'margin:12px 0 0;text-align:left;max-height:220px;overflow-y:auto;border-top:1px solid #eef0f2;padding:4px 8px 0;';
           line.insertAdjacentElement('afterend', box);
           var cap = document.createElement('div');
-          cap.textContent = 'Quizbook पर इस क्विज़ के स्कोर';
+          cap.textContent = 'Qwizbook पर इस क्विज़ के स्कोर';
           cap.style.cssText = 'font:700 12px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#6b7280;text-transform:uppercase;letter-spacing:.5px;margin:6px 4px 2px;';
           box.appendChild(cap);
           var list = document.createElement('div');
