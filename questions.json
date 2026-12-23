@@ -2155,6 +2155,545 @@
           "source": "https://gulzaronline.com/2017/01/18/interview-a-mediator-between-cultures-the-hindu-2017/"
         }
       ]
+    },
+    {
+      "date": "2027-01-10",
+      "questions": [
+        {
+          "id": "gz-175",
+          "category": "कविता",
+          "question": "«डाइरी» में सर्दियों की रात को याद करते हुए किस चीज़ की ओट का ज़िक्र है?",
+          "option_1": "पुरानी छतरी",
+          "option_2": "उलटी नाव",
+          "option_3": "टूटी मेज़",
+          "option_4": "बंद दुकान",
+          "correct_answer": "2",
+          "note": "डाइरी लिखने वाला याद करता है कि दोनों ने उलटी नाव के नीचे सर्दी से बचने की कोशिश की थी।",
+          "source": "https://www.rekhta.org/nazms/diary-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-176",
+          "category": "गीत",
+          "question": "«साथिया» के शीर्षक गीत को किसने गाया?",
+          "option_1": "शान",
+          "option_2": "के. के.",
+          "option_3": "कुणाल गांजावाला",
+          "option_4": "सोनू निगम",
+          "correct_answer": "4",
+          "note": "यश राज फ़िल्म्स ने शीर्षक गीत का गायन सोनू निगम के नाम दर्ज किया है।",
+          "source": "https://www.yashrajfilms.com/music/saathiya"
+        },
+        {
+          "id": "gz-177",
+          "category": "किताबें",
+          "question": "«प्लूटो» के अंग्रेज़ी संस्करण में छोटी कविताओं के साथ किस तरह के चित्र हैं?",
+          "option_1": "गुलज़ार के अपने रेखाचित्र",
+          "option_2": "पुरानी पारिवारिक तस्वीरें",
+          "option_3": "खगोल के नक़्शे",
+          "option_4": "फ़िल्मों के पोस्टर",
+          "correct_answer": "1",
+          "note": "निरुपमा दत्त के अंग्रेज़ी अनुवाद के साथ इस संस्करण में गुलज़ार के बनाए रेखाचित्र हैं।",
+          "source": "https://harpercollins.co.in/product/pluto/"
+        },
+        {
+          "id": "gz-178",
+          "category": "कविता",
+          "question": "«अलाव» की शुरुआत में रात भर कैसी हवा चलती रही?",
+          "option_1": "गर्म रेगिस्तानी लू",
+          "option_2": "समुद्री बयार",
+          "option_3": "सर्द हवा",
+          "option_4": "रेतीली आँधी",
+          "correct_answer": "3",
+          "note": "सर्द हवा के बीच दोनों रात भर अलाव तापते हैं।",
+          "source": "https://www.rekhta.org/nazms/alaav-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-179",
+          "category": "सिनेमा",
+          "question": "गुलज़ार की «किताब» किस बांग्ला कहानी पर आधारित है?",
+          "option_1": "देवदास",
+          "option_2": "पथिक",
+          "option_3": "काबुलीवाला",
+          "option_4": "समाप्ति",
+          "correct_answer": "2",
+          "note": "गुलज़ार ने समरेश बसु की कहानी «पथिक» से «किताब» बनाई।",
+          "source": "https://mubi.com/en/notebook/posts/gulzar-literary-ruminations"
+        },
+        {
+          "id": "gz-180",
+          "category": "कविता",
+          "question": "«लकड़ी की काठी» में चौक पर घोड़े को कौन मिलता है?",
+          "option_1": "नाई",
+          "option_2": "दर्जी",
+          "option_3": "मोची",
+          "option_4": "कवि",
+          "correct_answer": "1",
+          "note": "चौक पर नाई है और वह घोड़े की हजामत बनाता है।",
+          "source": "https://www.rekhta.org/nazms/lakdii-kii-kaathii-lakdii-kii-kaathii-kaathii-pe-ghodaa-gulzar-nazms?lang=hi"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "questions": [
+        {
+          "id": "gz-181",
+          "category": "कविता",
+          "question": "बल्लीमाराँ से शुरू होने वाली नज़्म «ग़ालिब» में नुक्कड़ पर किस पक्षी का ज़िक्र है?",
+          "option_1": "कबूतर",
+          "option_2": "मैना",
+          "option_3": "बटेर",
+          "option_4": "तोता",
+          "correct_answer": "3",
+          "note": "गुलज़ार ने नुक्कड़ का दृश्य रचते हुए बटेरों का ज़िक्र किया है।",
+          "source": "https://www.rekhta.org/nazms/gaalib-ballii-maaraan-ke-mohalle-kii-vo-pechiida-daliilon-kii-sii-galiyaan-gulzar-nazms-1?lang=hi"
+        },
+        {
+          "id": "gz-182",
+          "category": "गीत",
+          "question": "«मैंने तेरे लिए» के गायक कौन हैं?",
+          "option_1": "मुकेश",
+          "option_2": "तलत महमूद",
+          "option_3": "मन्ना डे",
+          "option_4": "किशोर कुमार",
+          "correct_answer": "1",
+          "note": "«आनंद» के इस गीत को मुकेश ने गाया।",
+          "source": "https://www.saregama.com/song/maine-tere-liye_20475"
+        },
+        {
+          "id": "gz-183",
+          "category": "कविता",
+          "question": "«दस्तक» में सीमा के उस पार से आए मेहमान पोटली में क्या लाते हैं?",
+          "option_1": "मक्खन",
+          "option_2": "चावल",
+          "option_3": "सूखे मेवे",
+          "option_4": "गुड़",
+          "correct_answer": "4",
+          "note": "मेहमान पिछली फ़सलों से बना गुड़ लाते हैं।",
+          "source": "https://www.rekhta.org/nazms/dastak-subah-subah-ik-khvaab-kii-dastak-par-darvaaza-khulaa-dekhaa-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-184",
+          "category": "जीवन",
+          "question": "गुलज़ार के अनुसार फ़िल्मों में आने से पहले वे कौन-सा काम करना चाहते थे, ताकि पढ़ने-लिखने का समय मिले?",
+          "option_1": "वकालत",
+          "option_2": "अध्यापन",
+          "option_3": "पत्रकारिता",
+          "option_4": "बैंकिंग",
+          "correct_answer": "2",
+          "note": "उन्होंने बताया कि वे अध्यापक बनना चाहते थे ताकि पढ़ने और लिखने का समय मिलता रहे।",
+          "source": "https://indiatogether.org/gulzar-interview-after-dadasaheb-phalke-award-people/"
+        },
+        {
+          "id": "gz-185",
+          "category": "गीत",
+          "question": "«मेरा कुछ सामान» किस गायिका की आवाज़ में है?",
+          "option_1": "गीता दत्त",
+          "option_2": "लता मंगेशकर",
+          "option_3": "उषा मंगेशकर",
+          "option_4": "आशा भोसले",
+          "correct_answer": "4",
+          "note": "«इजाज़त» के इस गीत को आशा भोसले ने गाया।",
+          "source": "https://www.saregama.com/song-lyrics/mera-kuchh-samaan_1630"
+        },
+        {
+          "id": "gz-186",
+          "category": "कविता",
+          "question": "«एक ख़्वाब» में सोनूँ अपने पास घर की चाबियाँ कहाँ रखती है?",
+          "option_1": "जूड़े में",
+          "option_2": "पर्स में",
+          "option_3": "साड़ी में",
+          "option_4": "किताब में",
+          "correct_answer": "3",
+          "note": "वक्ता सपने में देखता है कि सोनूँ घर की चाबियाँ अपनी साड़ी में खोंस लेती है।",
+          "source": "https://www.rekhta.org/nazms/ek-khvaab-ek-hii-khvaab-kaii-baar-yuunhii-dekhaa-main-ne-gulzar-nazms?lang=hi"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "questions": [
+        {
+          "id": "gz-187",
+          "category": "सिनेमा",
+          "question": "गुलज़ार की «अचानक» का पार्श्व संगीत किसने दिया?",
+          "option_1": "राहुल देव बर्मन",
+          "option_2": "मदन मोहन",
+          "option_3": "हेमंत कुमार",
+          "option_4": "सलिल चौधरी",
+          "correct_answer": "4",
+          "note": "«अचानक» में गाने नहीं हैं, लेकिन पार्श्व संगीत सलिल चौधरी का है।",
+          "source": "https://scroll.in/reel/973034/in-gulzars-cinema-estranged-lovers-joie-de-vivre-and-great-songs"
+        },
+        {
+          "id": "gz-188",
+          "category": "कविता",
+          "question": "«अकेले» की सुनसान राह पर वक्ता को बीच-बीच में किसके निशान मिलते हैं?",
+          "option_1": "पहियों के",
+          "option_2": "क़दमों के",
+          "option_3": "खुरों के",
+          "option_4": "बारिश के",
+          "correct_answer": "2",
+          "note": "राह पर कभी कुछ क़दमों के निशान मिलते हैं, जो थोड़ी दूर तक ही साथ देते हैं।",
+          "source": "https://www.rekhta.org/nazms/akele-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-189",
+          "category": "किताबें",
+          "question": "«बाल-ओ-पर» में गुलज़ार के कितने कविता-संग्रहों का पूरा पाठ है?",
+          "option_1": "छह",
+          "option_2": "चार",
+          "option_3": "सात",
+          "option_4": "आठ",
+          "correct_answer": "1",
+          "note": "इस द्विभाषी संकलन में छह संग्रहों का पूरा पाठ है। मूल देवनागरी पाठ के सामने अंग्रेज़ी अनुवाद है।",
+          "source": "https://harpercollins.co.in/product/baal-o-par/"
+        },
+        {
+          "id": "gz-190",
+          "category": "कविता",
+          "question": "«नज़्म» में काग़ज़ पर न टिकने वाले लफ़्ज़ किसकी तरह उड़ते हैं?",
+          "option_1": "पतंगों की तरह",
+          "option_2": "चिड़ियों की तरह",
+          "option_3": "तितलियों की तरह",
+          "option_4": "बादलों की तरह",
+          "correct_answer": "3",
+          "note": "कवि ऐसे लफ़्ज़ों की तुलना उड़ती हुई तितलियों से करते हैं।",
+          "source": "https://www.rekhta.org/nazms/nazm-gulzar-nazms-1?lang=hi"
+        },
+        {
+          "id": "gz-191",
+          "category": "गीत",
+          "question": "«तेरे बिना ज़िंदगी से» में लता मंगेशकर के साथ कौन गाते हैं?",
+          "option_1": "किशोर कुमार",
+          "option_2": "मोहम्मद रफ़ी",
+          "option_3": "मुकेश",
+          "option_4": "भूपिंदर सिंह",
+          "correct_answer": "1",
+          "note": "«आँधी» के इस युगल गीत की आवाज़ें लता मंगेशकर और किशोर कुमार की हैं।",
+          "source": "https://www.saregama.com/song-lyrics/tere-bina-zindagi-se_52616"
+        },
+        {
+          "id": "gz-192",
+          "category": "कविता",
+          "question": "«स्केच» में पौधे की तस्वीर किस चीज़ पर बनाई गई थी?",
+          "option_1": "किताब की जिल्द पर",
+          "option_2": "मेज़ की सतह पर",
+          "option_3": "पुराने अख़बार पर",
+          "option_4": "सिगरेट की डिबिया पर",
+          "correct_answer": "4",
+          "note": "स्केच सिगरेट की डिबिया पर बना था। कविता के अंत में पौधे पर फूल आ जाता है।",
+          "source": "https://www.rekhta.org/nazms/sketch-gulzar-nazms?lang=hi"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "questions": [
+        {
+          "id": "gz-193",
+          "category": "कविता",
+          "question": "«एक और रात» में रोज़ की चाँदनी के लिए किस कपड़े का बिंब आता है?",
+          "option_1": "रेशम",
+          "option_2": "मलमल",
+          "option_3": "मख़मल",
+          "option_4": "साटन",
+          "correct_answer": "1",
+          "note": "वक्ता को उस रात चाँद की किरणों में रोज़ जैसा रेशम नहीं दिखता।",
+          "source": "https://www.rekhta.org/nazms/ek-aur-raat-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-194",
+          "category": "जीवन",
+          "question": "गुलज़ार के साथ 58वें ज्ञानपीठ पुरस्कार के लिए किस संस्कृत विद्वान को चुना गया?",
+          "option_1": "सत्यव्रत शास्त्री",
+          "option_2": "राधावल्लभ त्रिपाठी",
+          "option_3": "जगद्गुरु रामभद्राचार्य",
+          "option_4": "रामकरण शर्मा",
+          "correct_answer": "3",
+          "note": "राष्ट्रपति ने 58वें ज्ञानपीठ पुरस्कार के अवसर पर रामभद्राचार्य और गुलज़ार दोनों को बधाई दी।",
+          "source": "http://presidentofindia.nic.in/press_releases/president-india-presents-58th-jnanpith-award"
+        },
+        {
+          "id": "gz-195",
+          "category": "सिनेमा",
+          "question": "गुलज़ार की «किनारा» में चंदन की भूमिका किसने निभाई?",
+          "option_1": "जीतेंद्र",
+          "option_2": "धर्मेंद्र",
+          "option_3": "विनोद खन्ना",
+          "option_4": "अमोल पालेकर",
+          "correct_answer": "2",
+          "note": "«किनारा» में धर्मेंद्र चंदन हैं और जीतेंद्र इंदर हैं।",
+          "source": "https://scroll.in/reel/973034/in-gulzars-cinema-estranged-lovers-joie-de-vivre-and-great-songs"
+        },
+        {
+          "id": "gz-196",
+          "category": "कविता",
+          "question": "«देखो आहिस्ता चलो» में नाज़ुक ख़्वाब किस चीज़ के बने बताए गए हैं?",
+          "option_1": "काग़ज़",
+          "option_2": "मोम",
+          "option_3": "मिट्टी",
+          "option_4": "काँच",
+          "correct_answer": "4",
+          "note": "वक्ता सँभलकर पाँव रखने को कहता है, क्योंकि ख़्वाब काँच के हैं।",
+          "source": "https://www.rekhta.org/nazms/dekho-aahista-chalo-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-197",
+          "category": "किताबें",
+          "question": "«अ पोएम अ डे» में चुनी हुई कविताओं के अनुवाद किन दो भाषाओं में दिए गए हैं?",
+          "option_1": "अंग्रेज़ी और पंजाबी",
+          "option_2": "अंग्रेज़ी और हिंदुस्तानी",
+          "option_3": "हिंदुस्तानी और बांग्ला",
+          "option_4": "पंजाबी और गुजराती",
+          "correct_answer": "2",
+          "note": "गुलज़ार ने अलग-अलग भारतीय भाषाओं की कविताएँ चुनकर उन्हें अंग्रेज़ी और हिंदुस्तानी में पेश किया।",
+          "source": "https://harpercollins.co.in/first-chapter/a-poem-a-day/"
+        },
+        {
+          "id": "gz-198",
+          "category": "कविता",
+          "question": "«बर्फ़ पिघलेगी» में ढलानों पर हरियाली आने से पहले क्या जागता है?",
+          "option_1": "सोए हुए बीज",
+          "option_2": "पक्षियों का झुंड",
+          "option_3": "सोया चरवाहा",
+          "option_4": "पहाड़ी झरना",
+          "correct_answer": "1",
+          "note": "बर्फ़ और कोहरा हटते हैं, फिर बीज जागते हैं और ढलानों पर हरियाली फैलती है।",
+          "source": "https://www.rekhta.org/nazms/barf-pighlegii-gulzar-nazms?lang=hi"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "questions": [
+        {
+          "id": "gz-199",
+          "category": "किताबें",
+          "question": "«रावी पार» की शीर्षक कहानी में दर्शन सिंह का परिवार किस शहर से निकलता है?",
+          "option_1": "लाहौर",
+          "option_2": "अमृतसर",
+          "option_3": "लायलपुर",
+          "option_4": "मुल्तान",
+          "correct_answer": "3",
+          "note": "कहानी में 1947 में दर्शन सिंह का परिवार लायलपुर से निकलता है।",
+          "source": "https://jugti.com/kosh/books/raavi-paar/"
+        },
+        {
+          "id": "gz-200",
+          "category": "कविता",
+          "question": "«अख़बार» में सुबह घर आने वाला अख़बार किससे लथपथ दिखाया गया है?",
+          "option_1": "कीचड़ से",
+          "option_2": "स्याही से",
+          "option_3": "राख से",
+          "option_4": "ख़ून से",
+          "correct_answer": "4",
+          "note": "कविता ख़बरों की हिंसा को ख़ून से लथपथ अख़बार के बिंब से दिखाती है।",
+          "source": "https://www.rekhta.org/nazms/akhbaar-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-201",
+          "category": "गीत",
+          "question": "«आने वाला पल जाने वाला है» किस फ़िल्म का गीत है?",
+          "option_1": "चुपके चुपके",
+          "option_2": "गोलमाल",
+          "option_3": "बातों बातों में",
+          "option_4": "छोटी सी बात",
+          "correct_answer": "2",
+          "note": "किशोर कुमार की आवाज़ वाला यह गीत «गोलमाल» के लिए लिखा गया।",
+          "source": "https://www.saregama.com/song-lyrics/aanewala-pal-janewala-hai_5476"
+        },
+        {
+          "id": "gz-202",
+          "category": "कविता",
+          "question": "«विरासत» में सांप्रदायिक हिंसा का शिकार हुआ बच्चा कितने साल का था?",
+          "option_1": "नौ",
+          "option_2": "दो",
+          "option_3": "ग्यारह",
+          "option_4": "बारह",
+          "correct_answer": "1",
+          "note": "कविता में बच्चे को केवल नौ बरस का बताया गया है।",
+          "source": "https://www.rekhta.org/nazms/viraasat-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-203",
+          "category": "सिनेमा",
+          "question": "«माचिस» का संगीत किसने दिया?",
+          "option_1": "ए. आर. रहमान",
+          "option_2": "इलैयाराजा",
+          "option_3": "विशाल भारद्वाज",
+          "option_4": "शंकर महादेवन",
+          "correct_answer": "3",
+          "note": "गुलज़ार के निर्देशन में बनी «माचिस» के संगीतकार विशाल भारद्वाज हैं।",
+          "source": "https://scroll.in/reel/973034/in-gulzars-cinema-estranged-lovers-joie-de-vivre-and-great-songs"
+        },
+        {
+          "id": "gz-204",
+          "category": "कविता",
+          "question": "«चम्पई धूप» की शुरुआत में धूप कहाँ बरस रही है?",
+          "option_1": "ऊँची इमारतों पर",
+          "option_2": "बर्फ़ पर",
+          "option_3": "सूखे खेतों पर",
+          "option_4": "तैरते द्वीपों पर",
+          "correct_answer": "4",
+          "note": "कविता की शुरुआत में खुले आकाश में तैरते द्वीपों पर चम्पई धूप पड़ती है।",
+          "source": "https://www.rekhta.org/nazms/champaii-dhuup-gulzar-nazms?lang=hi"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "questions": [
+        {
+          "id": "gz-205",
+          "category": "कविता",
+          "question": "«ख़ाना-ब-दोश» में भटकता व्यक्ति जंगल से कितने तिनके उठाता है?",
+          "option_1": "दो",
+          "option_2": "चार",
+          "option_3": "पाँच",
+          "option_4": "सात",
+          "correct_answer": "2",
+          "note": "कविता की शुरुआत में वह जंगल से चार तिनके उठाता है।",
+          "source": "https://www.rekhta.org/nazms/khaana-ba-dosh-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-206",
+          "category": "गीत",
+          "question": "«यारा सीली सीली» की धुन किसने बनाई?",
+          "option_1": "पंडित हृदयनाथ मंगेशकर",
+          "option_2": "मदन मोहन",
+          "option_3": "जयदेव",
+          "option_4": "आर.डी. बर्मन",
+          "correct_answer": "1",
+          "note": "«लेकिन…» के इस गीत की धुन हृदयनाथ मंगेशकर ने बनाई और लता मंगेशकर ने इसे गाया।",
+          "source": "https://www.saregama.com/song-lyrics/yara-seeli-seeli_20559"
+        },
+        {
+          "id": "gz-207",
+          "category": "कविता",
+          "question": "«मकान» में दीवारों से गिरता प्लस्तर किसकी तरह बताया गया है?",
+          "option_1": "पेड़ की सूखी छाल",
+          "option_2": "छत से गिरती बर्फ़",
+          "option_3": "पुराना काग़ज़",
+          "option_4": "सूखे ज़ख़्म की पपड़ी",
+          "correct_answer": "4",
+          "note": "पुराने मकान की दीवारों से प्लस्तर वैसे गिरता है जैसे सूखे ज़ख़्म से पपड़ी।",
+          "source": "https://www.rekhta.org/nazms/makaan-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-208",
+          "category": "जीवन",
+          "question": "गुलज़ार का मुंबई में शुरुआती जुड़ाव किस जन-नाट्य संस्था से था?",
+          "option_1": "पृथ्वी थिएटर्स",
+          "option_2": "इंडियन नेशनल थिएटर",
+          "option_3": "इप्टा",
+          "option_4": "थिएटर यूनिट",
+          "correct_answer": "3",
+          "note": "लिखने की ओर बढ़ते हुए गुलज़ार इंडियन पीपल्स थिएटर एसोसिएशन (इप्टा) से जुड़े।",
+          "source": "https://indianexpress.com/article/express-sunday-eye/gulzar-at-home-im-at-the-space-im-most-comfortable-with-my-desk-9913864/"
+        },
+        {
+          "id": "gz-209",
+          "category": "गीत",
+          "question": "«दिल ढूँढता है» की धुन किस संगीतकार ने बनाई?",
+          "option_1": "मदन मोहन",
+          "option_2": "ख़य्याम",
+          "option_3": "रवींद्र जैन",
+          "option_4": "उषा खन्ना",
+          "correct_answer": "1",
+          "note": "सारेगामा के अनुसार «मौसम» के इस गीत का संगीत मदन मोहन का है।",
+          "source": "https://www.saregama.com/song-lyrics/dil-dhundta-hain_53702"
+        },
+        {
+          "id": "gz-210",
+          "category": "कविता",
+          "question": "«लैंडस्केप» में जवान पेड़ से कौन बात करने को कहता है?",
+          "option_1": "एक सूखा बरगद",
+          "option_2": "एक बूढ़ा पाम",
+          "option_3": "एक ऊँचा देवदार",
+          "option_4": "एक दुबला बाँस",
+          "correct_answer": "2",
+          "note": "समुद्रतट के पास बूढ़ा पाम अकेलापन तोड़ने के लिए जवान पेड़ से बात करना चाहता है।",
+          "source": "https://www.rekhta.org/nazms/landscape-gulzar-nazms?lang=hi"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "questions": [
+        {
+          "id": "gz-211",
+          "category": "कविता",
+          "question": "«हिरासत» की शुरुआत में वक्ता किस समय शहर आता है?",
+          "option_1": "आधी रात में",
+          "option_2": "सुबह के उजाले में",
+          "option_3": "दोपहर की धूप में",
+          "option_4": "धुँधली शाम में",
+          "correct_answer": "4",
+          "note": "वक्ता एक धुँधली, अलसाई शाम को सुनसान शहर में आता है।",
+          "source": "https://www.rekhta.org/nazms/hiraasat-dhundlaaii-huii-shaam-thii-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-212",
+          "category": "सिनेमा",
+          "question": "«आँधी» में आरती अपने पति जे.के. को गर्भवती होने की ख़बर कैसे देती है?",
+          "option_1": "चिट्ठी लिखकर",
+          "option_2": "टेलीफ़ोन करके",
+          "option_3": "तार के ज़रिए",
+          "option_4": "रेडियो संदेश से",
+          "correct_answer": "3",
+          "note": "एक ही घर में रहने के बावजूद आरती यह ख़बर जे.के. को तार से देती है।",
+          "source": "https://mubi.com/en/notebook/posts/gulzar-literary-ruminations"
+        },
+        {
+          "id": "gz-213",
+          "category": "जीवन",
+          "question": "गुलज़ार को बिमल रॉय से पहली मुलाक़ात के लिए कौन ले गया था?",
+          "option_1": "देबू सेन",
+          "option_2": "शैलेंद्र",
+          "option_3": "सलिल चौधरी",
+          "option_4": "हेमंत कुमार",
+          "correct_answer": "1",
+          "note": "गुलज़ार की याद के मुताबिक बिमल रॉय के सहायक देबू सेन ने उनका परिचय कराया।",
+          "source": "https://scroll.in/reel/1014388/gulzar-on-bimal-roy-the-director-who-lived-and-breathed-films"
+        },
+        {
+          "id": "gz-214",
+          "category": "किताबें",
+          "question": "गुलज़ार ने «समय का खटोला» मुख्य रूप से किन पाठकों के लिए लिखा है?",
+          "option_1": "अभिनय के छात्रों के लिए",
+          "option_2": "बच्चों के लिए",
+          "option_3": "नए फ़िल्मकारों के लिए",
+          "option_4": "अनुवादकों के लिए",
+          "correct_answer": "2",
+          "note": "«समय का खटोला» बच्चों की कविताओं और गीतों का संग्रह है।",
+          "source": "https://harpercollins.co.in/product/samay-ka-khatola/"
+        },
+        {
+          "id": "gz-215",
+          "category": "कविता",
+          "question": "«वक़्त-2» में वक़्त की आँख पर पट्टी बाँधकर कौन-सा खेल खेला जाता है?",
+          "option_1": "कबड्डी",
+          "option_2": "खो-खो",
+          "option_3": "आँख-मिचौली",
+          "option_4": "रस्साकशी",
+          "correct_answer": "3",
+          "note": "वक़्त की आँख पर पट्टी है और रात, दिन, चाँद तथा वक्ता आँख-मिचौली खेल रहे हैं।",
+          "source": "https://www.rekhta.org/nazms/vaqt-2-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-216",
+          "category": "गीत",
+          "question": "«ऐ उड़ी उड़ी उड़ी» किसकी आवाज़ में है?",
+          "option_1": "उदित नारायण",
+          "option_2": "हरिहरन",
+          "option_3": "शंकर महादेवन",
+          "option_4": "अदनान सामी",
+          "correct_answer": "4",
+          "note": "यश राज फ़िल्म्स ने «साथिया» के इस गीत का गायन अदनान सामी के नाम दर्ज किया है।",
+          "source": "https://www.yashrajfilms.com/music/saathiya/aye-udi-udi-udi-song-lyrics"
+        }
+      ]
     }
   ]
 }
