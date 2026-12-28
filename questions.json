@@ -2694,6 +2694,545 @@
           "source": "https://www.yashrajfilms.com/music/saathiya/aye-udi-udi-udi-song-lyrics"
         }
       ]
+    },
+    {
+      "date": "2027-01-17",
+      "questions": [
+        {
+          "id": "gz-217",
+          "category": "कविता",
+          "question": "«रूह देखी है कभी!» में किसी झील पर रात बिताने के लिए किस सवारी का ज़िक्र है?",
+          "option_1": "बजरा",
+          "option_2": "शिकारा",
+          "option_3": "डोंगी",
+          "option_4": "स्टीमर",
+          "correct_answer": "2",
+          "note": "नज़्म झील पर शिकारे में रात बसर करने की कल्पना करती है।",
+          "source": "https://www.rekhta.org/nazms/ruuh-dekhii-hai-kabhii-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-218",
+          "category": "गीत",
+          "question": "«मुसाफ़िर हूँ यारों» के गायक कौन हैं?",
+          "option_1": "मोहम्मद रफ़ी",
+          "option_2": "महेंद्र कपूर",
+          "option_3": "भूपिंदर सिंह",
+          "option_4": "किशोर कुमार",
+          "correct_answer": "4",
+          "note": "«परिचय» के इस गीत को किशोर कुमार ने गाया।",
+          "source": "https://www.saregama.com/song/musafir-hoon-yaron_12528"
+        },
+        {
+          "id": "gz-219",
+          "category": "किताबें",
+          "question": "प्रकाशक के परिचय के अनुसार «100 लिरिक्स» में गीतों के साथ क्या मिलता है?",
+          "option_1": "गीत बनने के क़िस्से",
+          "option_2": "फ़िल्मों के संवाद",
+          "option_3": "धुनों की स्वरलिपि",
+          "option_4": "गायकों के साक्षात्कार",
+          "correct_answer": "1",
+          "note": "पेंगुइन के अनुसार किताब में गीत-रचना से जुड़े क़िस्से और गुलज़ार के रेखाचित्र हैं।",
+          "source": "https://www.penguin.co.in/book/100-lyrics-2/"
+        },
+        {
+          "id": "gz-220",
+          "category": "कविता",
+          "question": "«गिरहें» में वक्ता बिना गाँठ वाली बुनाई का तरीक़ा किससे सीखना चाहता है?",
+          "option_1": "कुम्हार से",
+          "option_2": "दर्ज़ी से",
+          "option_3": "जुलाहे से",
+          "option_4": "बढ़ई से",
+          "correct_answer": "3",
+          "note": "वक्ता यार जुलाहे से वह तरकीब सिखाने को कहता है।",
+          "source": "https://www.rekhta.org/nazms/girhen-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-221",
+          "category": "सिनेमा",
+          "question": "गुलज़ार की टीवी शृंखला «मिर्ज़ा ग़ालिब» में ग़ालिब की भूमिका किसने निभाई?",
+          "option_1": "ओम पुरी",
+          "option_2": "नसीरुद्दीन शाह",
+          "option_3": "कुलभूषण खरबंदा",
+          "option_4": "पंकज कपूर",
+          "correct_answer": "2",
+          "note": "दूरदर्शन की इस शृंखला में नसीरुद्दीन शाह ग़ालिब बने।",
+          "source": "https://indianexpress.com/article/entertainment/television/mirza-ghalib-tv-show-5000763/"
+        },
+        {
+          "id": "gz-222",
+          "category": "कविता",
+          "question": "«वो जो शाएर था» के अजीब से शायर के बारे में लोग आख़िर में क्या कहते हैं?",
+          "option_1": "उसने ख़ुद-कुशी की",
+          "option_2": "वह शहर छोड़ कर गया",
+          "option_3": "उसने लिखना छोड़ा",
+          "option_4": "वह संन्यासी बना",
+          "correct_answer": "1",
+          "note": "नज़्म के अंत में लोग कहते हैं कि उसने ख़ुद-कुशी की है।",
+          "source": "https://www.rekhta.org/nazms/vo-jo-shaaer-thaa-gulzar-nazms?lang=hi"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "questions": [
+        {
+          "id": "gz-223",
+          "category": "कविता",
+          "question": "«ख़ुदा» में काले घर में सूरज रखे जाने पर वक्ता क्या जलाकर अपना रास्ता खोलता है?",
+          "option_1": "एक मशाल",
+          "option_2": "एक अलाव",
+          "option_3": "एक चराग़",
+          "option_4": "एक तीली",
+          "correct_answer": "3",
+          "note": "वक्ता एक चराग़ जलाकर अपनी बाज़ी आगे बढ़ाता है।",
+          "source": "https://www.rekhta.org/nazms/khudaa-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-224",
+          "category": "गीत",
+          "question": "«किनारा» के «नाम गुम जाएगा» में लता मंगेशकर के साथ कौन गाते हैं?",
+          "option_1": "भूपिंदर सिंह",
+          "option_2": "किशोर कुमार",
+          "option_3": "सुरेश वाडकर",
+          "option_4": "हेमंत कुमार",
+          "correct_answer": "1",
+          "note": "सारेगामा गायन का श्रेय लता मंगेशकर और भूपिंदर सिंह को देता है।",
+          "source": "https://www.saregama.com/song/naam-goom-jayega_20914"
+        },
+        {
+          "id": "gz-225",
+          "category": "कविता",
+          "question": "«लिबास» के अनुसार रिश्ते कपड़े होते तो उन्हें किसकी तरह बदला जा सकता था?",
+          "option_1": "चप्पलों",
+          "option_2": "चादरों",
+          "option_3": "पर्दों",
+          "option_4": "क़मीज़ों",
+          "correct_answer": "4",
+          "note": "नज़्म कहती है कि तब रिश्ते क़मीज़ों की तरह बदल लिए जाते।",
+          "source": "https://www.rekhta.org/nazms/libaas-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-226",
+          "category": "जीवन",
+          "question": "गुलज़ार का जन्म के समय का नाम क्या था?",
+          "option_1": "हरबंस सिंह आनंद",
+          "option_2": "सम्पूरण सिंह कालरा",
+          "option_3": "मनमोहन सिंह चावला",
+          "option_4": "गुरचरण सिंह अहलूवालिया",
+          "correct_answer": "2",
+          "note": "जन्म के समय उनका नाम सम्पूरण सिंह कालरा था।",
+          "source": "https://scroll.in/reel/1095292/gulzar-made-his-name-in-mumbai-but-punjab-never-left-him"
+        },
+        {
+          "id": "gz-227",
+          "category": "गीत",
+          "question": "«तुझसे नाराज़ नहीं ज़िंदगी» किस फ़िल्म का गीत है?",
+          "option_1": "किताब",
+          "option_2": "परिचय",
+          "option_3": "कोशिश",
+          "option_4": "मासूम",
+          "correct_answer": "4",
+          "note": "गुलज़ार का लिखा यह गीत «मासूम» में है।",
+          "source": "https://www.saregama.com/song/tujhse-naraz-nahin-zindagi_21092"
+        },
+        {
+          "id": "gz-228",
+          "category": "कविता",
+          "question": "«ख़ुद-कुशी» में झगड़े की आवाज़ किस चीज़ के गिरने जैसी बताई गई है?",
+          "option_1": "लकड़ी",
+          "option_2": "पत्थर",
+          "option_3": "काँच",
+          "option_4": "मिट्टी",
+          "correct_answer": "3",
+          "note": "दीवारों पर गिरी आवाज़ की तुलना काँच के गिरने से की गई है।",
+          "source": "https://www.rekhta.org/nazms/khud-kushii-gulzar-nazms?lang=hi"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "questions": [
+        {
+          "id": "gz-229",
+          "category": "सिनेमा",
+          "question": "«मिर्ज़ा ग़ालिब» शृंखला में उमराव बेगम की भूमिका किसने निभाई?",
+          "option_1": "नीना गुप्ता",
+          "option_2": "दीप्ति नवल",
+          "option_3": "सुप्रिया पाठक",
+          "option_4": "तन्वी आज़मी",
+          "correct_answer": "4",
+          "note": "इंडियन एक्सप्रेस के अनुसार तन्वी आज़मी ने उमराव बेगम और नीना गुप्ता ने नवाब जान का किरदार निभाया।",
+          "source": "https://indianexpress.com/article/entertainment/television/mirza-ghalib-tv-show-5000763/"
+        },
+        {
+          "id": "gz-230",
+          "category": "कविता",
+          "question": "«पेंटिंग» में वक्ता ने सफ़ेद कैनवस पर लाल रंगों से क्या बनाया था?",
+          "option_1": "गुलाब",
+          "option_2": "सूरज",
+          "option_3": "महताब",
+          "option_4": "चिनार",
+          "correct_answer": "2",
+          "note": "वक्ता ने आतिशीं लाल रंगों से एक सूरज बनाया, और सुबह तक कैनवस जल गया।",
+          "source": "https://www.rekhta.org/nazms/panting-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-231",
+          "category": "किताबें",
+          "question": "«स्पिनिंग द मोमेंट्स» की कविताएँ प्रकाशक के अनुसार किन विषयों को टटोलती हैं?",
+          "option_1": "पहचान और स्मृति",
+          "option_2": "खेल और रोमांच",
+          "option_3": "इतिहास और युद्ध",
+          "option_4": "खान-पान और त्योहार",
+          "correct_answer": "1",
+          "note": "पेंगुइन के परिचय में पहचान, संदेह, स्मृति और भाषा की सीमाओं का ज़िक्र है।",
+          "source": "https://www.penguin.co.in/book/spinning-the-moments/"
+        },
+        {
+          "id": "gz-232",
+          "category": "कविता",
+          "question": "«बोसकी» नज़्म के अंत के मुताबिक़ उस बरस बेटी कितने साल की होने वाली थी?",
+          "option_1": "सोलह",
+          "option_2": "इक्कीस",
+          "option_3": "अठारह",
+          "option_4": "बारह",
+          "correct_answer": "3",
+          "note": "नज़्म का आख़िरी हिस्सा कहता है कि बोसकी इस बरस अठारह की होगी।",
+          "source": "https://www.rekhta.org/nazms/boskii-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-233",
+          "category": "गीत",
+          "question": "«दो दीवाने शहर में» किस फ़िल्म का गीत है?",
+          "option_1": "घरौंदा",
+          "option_2": "गोलमाल",
+          "option_3": "दूरियाँ",
+          "option_4": "बसेरा",
+          "correct_answer": "1",
+          "note": "भूपिंदर सिंह और रूना लैला का यह गीत «घरौंदा» में है।",
+          "source": "https://www.saregama.com/song/do-deewane-shaher-mein_13356"
+        },
+        {
+          "id": "gz-234",
+          "category": "कविता",
+          "question": "«तआक़ुब» में वक्ता जंगल में सुबह से किस जानवर का पीछा कर रहा है?",
+          "option_1": "चीता",
+          "option_2": "बारहसिंघा",
+          "option_3": "जंगली घोड़ा",
+          "option_4": "हिरन",
+          "correct_answer": "4",
+          "note": "पूरी नज़्म वक्ता और एक होशियार हिरन के पीछा करने की कहानी है।",
+          "source": "https://www.rekhta.org/nazms/taaaqub-gulzar-nazms?lang=hi"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "questions": [
+        {
+          "id": "gz-235",
+          "category": "कविता",
+          "question": "«कंधे झुक जाते हैं» में वक्ता क्या चढ़ते हुए हाँप जाने की बात करता है?",
+          "option_1": "तेज़ चढ़ानें",
+          "option_2": "लंबी सीढ़ियाँ",
+          "option_3": "ऊँची दीवारें",
+          "option_4": "रेत के टीले",
+          "correct_answer": "1",
+          "note": "लंबे सफ़र में तेज़ चढ़ानें चढ़ते हुए वह हाँप जाता है।",
+          "source": "https://www.rekhta.org/nazms/kandhe-jhuk-jaate-hain-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-236",
+          "category": "जीवन",
+          "question": "अपने जन्मस्थान की याद में गुलज़ार शुरुआती लेखन में किस नाम से दर्ज मिलते हैं?",
+          "option_1": "गुलज़ार देहलवी",
+          "option_2": "गुलज़ार पंजाबी",
+          "option_3": "गुलज़ार दीनवी",
+          "option_4": "गुलज़ार बम्बइया",
+          "correct_answer": "3",
+          "note": "दीना से जुड़ा नाम «गुलज़ार दीनवी» शुरुआती लेखन और फ़िल्म-श्रेय में मिलता है।",
+          "source": "https://scroll.in/reel/1095292/gulzar-made-his-name-in-mumbai-but-punjab-never-left-him"
+        },
+        {
+          "id": "gz-237",
+          "category": "सिनेमा",
+          "question": "गुलज़ार «आँधी» की पटकथा पूरी करने महाबलीपुरम गए, तो वहाँ किस फ़िल्म की कहानी तैयार हो गई?",
+          "option_1": "नमकीन",
+          "option_2": "मौसम",
+          "option_3": "अंगूर",
+          "option_4": "किनारा",
+          "correct_answer": "2",
+          "note": "गुलज़ार के मुताबिक़ वहाँ जो कहानी विकसित हुई वह आगे «मौसम» बनी।",
+          "source": "https://scroll.in/reel/913766/who-wrote-the-classic-hindi-film-aandhi-and-was-it-based-on-indira-gandhi-gulzar-clears-the-air"
+        },
+        {
+          "id": "gz-238",
+          "category": "कविता",
+          "question": "«घुटन» में वक्ता साफ़ की हुई रगों में क्या भरने की बात करता है?",
+          "option_1": "चंदन का बुरादा",
+          "option_2": "गुलाब का अर्क़",
+          "option_3": "नदी का पानी",
+          "option_4": "रेशम की बुक्की",
+          "correct_answer": "4",
+          "note": "वक्ता रगों में जलाए हुए रेशम की बुक्की भरने की कल्पना करता है।",
+          "source": "https://www.rekhta.org/nazms/ghutan-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-239",
+          "category": "किताबें",
+          "question": "«निंदिया चोर» के इस संस्करण में बांग्ला मूल और गुलज़ार के अनुवाद के साथ क्या है?",
+          "option_1": "सत्यजित राय के बनाए रेखाचित्र",
+          "option_2": "टैगोर के अंग्रेज़ी अनुवाद",
+          "option_3": "गुलज़ार की नई कहानियाँ",
+          "option_4": "गीतों की स्वरलिपियाँ",
+          "correct_answer": "2",
+          "note": "हार्परकॉलिन्स के अनुसार इसमें मूल बांग्ला और टैगोर के अपने अंग्रेज़ी अनुवाद भी हैं।",
+          "source": "https://harpercollins.co.in/product/nindiya-chor-the-crescent-moon/"
+        },
+        {
+          "id": "gz-240",
+          "category": "कविता",
+          "question": "«नसीरूद्दीन शाह के लिए» में अदाकार कहता है कि वह सिर्फ़ अदाकार नहीं, और क्या है?",
+          "option_1": "वक़्त की तस्वीर",
+          "option_2": "शहर की आवाज़",
+          "option_3": "ख़्वाब का साया",
+          "option_4": "कहानी का आईना",
+          "correct_answer": "1",
+          "note": "नज़्म के अंत में अदाकार ख़ुद को वक़्त की तस्वीर भी कहता है।",
+          "source": "https://www.rekhta.org/nazms/nasiirddiin-shaah-ke-liye-ik-adaakaar-huun-main-gulzar-nazms?lang=hi"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "questions": [
+        {
+          "id": "gz-241",
+          "category": "किताबें",
+          "question": "प्रकाशक के अनुसार «आमची मुंबई» में गुलज़ार की किस तरह की रचनाएँ हैं?",
+          "option_1": "नाटक और छोटे एकांकी",
+          "option_2": "पुरानी ग़ज़लें और रुबाइयाँ",
+          "option_3": "कविताएँ और छोटा गद्य",
+          "option_4": "निजी ख़त और डायरी",
+          "correct_answer": "3",
+          "note": "हार्परकॉलिन्स के अनुसार इसमें मुंबई पर गुलज़ार की कविताएँ और छोटे गद्य हैं।",
+          "source": "https://harpercollins.co.in/product/aamchi-mumbai-my-city-in-stories-and-poems"
+        },
+        {
+          "id": "gz-242",
+          "category": "कविता",
+          "question": "«शेर और ख़रगोश» में सबसे पहले ख़ुद शेर की ख़ुराक बनने कौन जाता है?",
+          "option_1": "बूढ़ा गीदड़",
+          "option_2": "नन्हा हिरन",
+          "option_3": "काला भालू",
+          "option_4": "बूढ़ा बकरा",
+          "correct_answer": "4",
+          "note": "बड़े पीर बकरे जी अपनी कम बची उम्र का हवाला देकर सबसे पहले जाते हैं।",
+          "source": "https://www.rekhta.org/nazms/sher-aur-khargosh-bahut-hii-bade-ek-jangal-men-ik-baar-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-243",
+          "category": "गीत",
+          "question": "«हमने देखी है उन आँखों की महकती ख़ुशबू» की धुन किसने बनाई?",
+          "option_1": "मदन मोहन",
+          "option_2": "हेमंत कुमार",
+          "option_3": "सलिल चौधरी",
+          "option_4": "एस.डी. बर्मन",
+          "correct_answer": "2",
+          "note": "«ख़ामोशी» के इस गीत का संगीत हेमंत कुमार का है।",
+          "source": "https://www.saregama.com/song/hamne-dekhi-hai-un-ankhon-ki_6899"
+        },
+        {
+          "id": "gz-244",
+          "category": "कविता",
+          "question": "«किर्चें» में वक्ता की साँसों में अटका काँच-सा टुकड़ा किस चीज़ का है?",
+          "option_1": "एक नज़्म का",
+          "option_2": "एक ख़्वाब का",
+          "option_3": "एक याद का",
+          "option_4": "एक ख़त का",
+          "correct_answer": "1",
+          "note": "दिन भर साँसों में सरकने वाला टुकड़ा एक नज़्म का है।",
+          "source": "https://www.rekhta.org/nazms/kirchen-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-245",
+          "category": "सिनेमा",
+          "question": "1985 की फ़िल्म «ग़ुलामी», जिसमें गुलज़ार के गीत हैं, के निर्देशक कौन हैं?",
+          "option_1": "सुभाष घई",
+          "option_2": "रमेश सिप्पी",
+          "option_3": "जे.पी. दत्ता",
+          "option_4": "महेश भट्ट",
+          "correct_answer": "3",
+          "note": "स्क्रॉल का लेख «ग़ुलामी» को जे.पी. दत्ता की फ़िल्म बताता है।",
+          "source": "https://scroll.in/reel/1095292/gulzar-made-his-name-in-mumbai-but-punjab-never-left-him"
+        },
+        {
+          "id": "gz-246",
+          "category": "कविता",
+          "question": "टेबल लैम्प वाली नज़्म «'ग़ालिब'» में सुबह दीवान के पन्नों से क्या उठाना पड़ता है?",
+          "option_1": "सूखे हुए फूल",
+          "option_2": "काग़ज़ की कतरन",
+          "option_3": "मोम की बूँदें",
+          "option_4": "परवानों की राख",
+          "correct_answer": "4",
+          "note": "रात को ग़ज़लें सुनने आए परवानों की राख सुबह पन्नों से उठानी पड़ती है।",
+          "source": "https://www.rekhta.org/nazms/gaalib-raat-ko-aksar-hotaa-hai-parvaane-aa-kar-gulzar-nazms?lang=hi"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "questions": [
+        {
+          "id": "gz-247",
+          "category": "कविता",
+          "question": "«कल इक पहाड़ पे सर रख के सो रहा था जब» में वक्ता ख़ुद को किस क़िस्से के पात्र जैसा कहता है?",
+          "option_1": "सिंदबाद",
+          "option_2": "अली बाबा",
+          "option_3": "शेख़ चिल्ली",
+          "option_4": "हातिम ताई",
+          "correct_answer": "2",
+          "note": "ख़ज़ाने को देखकर वक्ता ख़ुद को ग़रीब अली बाबा कहता है।",
+          "source": "https://www.rekhta.org/nazms/kal-ik-pahaad-pe-sar-rakh-ke-so-rahaa-thaa-jab-kal-ik-pahaad-pe-sar-rakh-ke-so-rahaa-thaa-jab-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-248",
+          "category": "गीत",
+          "question": "«इस मोड़ से जाते हैं» किस फ़िल्म का गीत है?",
+          "option_1": "आँधी",
+          "option_2": "नमकीन",
+          "option_3": "ख़ुशबू",
+          "option_4": "किनारा",
+          "correct_answer": "1",
+          "note": "किशोर कुमार और लता मंगेशकर का यह युगल गीत «आँधी» में है।",
+          "source": "https://www.saregama.com/song/is-mod-se-jate-hain_52618"
+        },
+        {
+          "id": "gz-249",
+          "category": "कविता",
+          "question": "बाल-कविता «बारिश होगी» में गंदे पानी से लौटने पर किस तेल की मालिश की चेतावनी है?",
+          "option_1": "नारियल तेल",
+          "option_2": "बादाम तेल",
+          "option_3": "तिल का तेल",
+          "option_4": "कड़वा तेल",
+          "correct_answer": "4",
+          "note": "गंदे पानी में जाने पर खुजली और ऊपर से कड़वे तेल की मालिश की बात है।",
+          "source": "https://www.rekhta.org/nazms/baarish-hogii-baarish-baarish-baarish-hogii-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-250",
+          "category": "जीवन",
+          "question": "बेटी का घर का नाम «बोस्की» जिस «बोस्की» से आया है, वह क्या है?",
+          "option_1": "एक पहाड़ी फूल",
+          "option_2": "एक लोक राग",
+          "option_3": "एक तरह का रेशम",
+          "option_4": "एक मीठा फल",
+          "correct_answer": "3",
+          "note": "बोस्की चीन से आया एक मुलायम, क़ीमती रेशम है।",
+          "source": "https://scroll.in/reel/1072140/the-rigour-discipline-and-beauty-behind-gulzars-immortal-film-song-lyrics"
+        },
+        {
+          "id": "gz-251",
+          "category": "गीत",
+          "question": "«हज़ार राहें मुड़ के देखीं» का संगीत किसने दिया?",
+          "option_1": "ख़य्याम",
+          "option_2": "मदन मोहन",
+          "option_3": "राजेश रोशन",
+          "option_4": "लक्ष्मीकांत प्यारेलाल",
+          "correct_answer": "1",
+          "note": "«थोड़ी सी बेवफ़ाई» के इस युगल गीत का संगीत ख़य्याम का है।",
+          "source": "https://www.saregama.com/song/hazaar-rahen-mud-ke-dekhin-duet_51917"
+        },
+        {
+          "id": "gz-252",
+          "category": "कविता",
+          "question": "«देर आमद» के हिसाब से धरती के पास अब कितने साल बचे हैं?",
+          "option_1": "चार बिलियन",
+          "option_2": "तीन बिलियन",
+          "option_3": "आठ बिलियन",
+          "option_4": "एक बिलियन",
+          "correct_answer": "2",
+          "note": "आठ बिलियन की अनुमानित उम्र में से वक्ता तीन बिलियन साल बाक़ी बताता है।",
+          "source": "https://www.rekhta.org/nazms/der-aamad-aath-hii-billion-umr-zamiin-kii-hogii-shaayad-gulzar-nazms?lang=hi"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-23",
+      "questions": [
+        {
+          "id": "gz-253",
+          "category": "कविता",
+          "question": "«बारिश होती है तो पानी को भी लग जाते हैं पाँव» में उछलते पानी की तुलना किससे की गई है?",
+          "option_1": "स्कूल से छूटे बच्चों से",
+          "option_2": "मेले जाती टोली से",
+          "option_3": "नाचते हुए मोरों से",
+          "option_4": "मैच जीते लड़कों से",
+          "correct_answer": "4",
+          "note": "गली में उछलता पानी मैच जीतकर लौटते लड़कों जैसा लगता है।",
+          "source": "https://www.rekhta.org/nazms/baarish-hotii-hai-to-paanii-ko-bhii-lag-jaate-hain-paanv-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-254",
+          "category": "सिनेमा",
+          "question": "सारेगामा की सूची के अनुसार फ़िल्म «ख़ामोशी» के कलाकारों में कौन हैं?",
+          "option_1": "नूतन",
+          "option_2": "साधना",
+          "option_3": "वहीदा रहमान",
+          "option_4": "माला सिन्हा",
+          "correct_answer": "3",
+          "note": "सारेगामा के पन्ने पर कलाकारों में स्नेहलता और वहीदा रहमान के नाम हैं।",
+          "source": "https://www.saregama.com/song/hamne-dekhi-hai-un-ankhon-ki_6899"
+        },
+        {
+          "id": "gz-255",
+          "category": "जीवन",
+          "question": "मुंबई के शुरुआती दिनों में गुज़ारे के लिए गुलज़ार ने कहाँ काम किया?",
+          "option_1": "मोटर गैराज में",
+          "option_2": "कपड़ा मिल में",
+          "option_3": "छापेख़ाने में",
+          "option_4": "रेडियो स्टेशन में",
+          "correct_answer": "1",
+          "note": "वे एक मोटर गैराज में काम करते थे और रंग सूखने के समय पढ़ लेते थे।",
+          "source": "https://indianexpress.com/article/express-sunday-eye/in-conversation-with-gulzar-a-poet-for-the-ages-10905847/"
+        },
+        {
+          "id": "gz-256",
+          "category": "किताबें",
+          "question": "गुलज़ार से बातचीतों की किताब «बोसकीयाना» का संपादन किसने किया?",
+          "option_1": "अशोक चक्रधर",
+          "option_2": "यशवंत व्यास",
+          "option_3": "विनोद खेतान",
+          "option_4": "प्रयाग शुक्ल",
+          "correct_answer": "2",
+          "note": "इंडियन एक्सप्रेस के अनुसार इस किताब का संपादन यशवंत व्यास ने किया।",
+          "source": "https://indianexpress.com/article/books-and-literature/new-book-peeks-into-gulzars-life-philosophies-7046323/"
+        },
+        {
+          "id": "gz-257",
+          "category": "कविता",
+          "question": "«उलझन» में पछतावे से बेचैन वक्ता फिर से क्या करने का प्रस्ताव रखता है?",
+          "option_1": "घूमकर आने का",
+          "option_2": "ख़त लिखने का",
+          "option_3": "लड़कर देखने का",
+          "option_4": "घर बदलने का",
+          "correct_answer": "3",
+          "note": "वक्ता कहता है कि आओ फिर लड़कर देखें, शायद अलग होने का बेहतर सबब मिल जाए।",
+          "source": "https://www.rekhta.org/nazms/uljhan-ek-pashemaanii-rahtii-hai-gulzar-nazms?lang=hi"
+        },
+        {
+          "id": "gz-258",
+          "category": "गीत",
+          "question": "«ग़ुलामी» के «ज़े-हाल-ए-मिस्कीं» वाले गीत के लिए गुलज़ार ने किस कवि का शेर आधार बनाया?",
+          "option_1": "बुल्ले शाह",
+          "option_2": "बाबा फ़रीद",
+          "option_3": "वारिस शाह",
+          "option_4": "अमीर ख़ुसरो",
+          "correct_answer": "4",
+          "note": "लेख के अनुसार गुलज़ार ने अमीर ख़ुसरो के फ़ारसी शेर को प्रेम-गीत में ढाला।",
+          "source": "https://scroll.in/reel/1095292/gulzar-made-his-name-in-mumbai-but-punjab-never-left-him"
+        }
+      ]
     }
   ]
 }
